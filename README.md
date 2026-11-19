@@ -14,9 +14,9 @@ It then:
 3. spot-checked random hits at their source repositories;
 4. ran hand-picked exemplars from NDE through the servers.
 
-The write-up is in [`docs/nde-pilot.md`](docs/nde-pilot.md), a snapshot of the working Google Doc as of 2026-10-28.
+The write-up is in [`docs/nde-pilot.md`](docs/nde-pilot.md), a snapshot of the working Google Doc as of 2026-10-30. The exemplar runs are reported in full in [`runs/exemplars/EXEMPLARS.md`](runs/exemplars/EXEMPLARS.md).
 
-## Status (2026-10-29)
+## Status (2026-10-30)
 
 | Step | decoupler | CellTypist |
 |---|---|---|
@@ -24,9 +24,9 @@ The write-up is in [`docs/nde-pilot.md`](docs/nde-pilot.md), a snapshot of the w
 | New dataset | GSE52778 (airway, dexamethasone): 3/3 pre-declared expectations pass | PBMC 3k: 97.7% agreement with author labels |
 | NDE search | 48,684 human bulk RNA-seq series with at least 3 samples | 117,912 single-cell RNA-seq records |
 | Random spot check (20 each) | 14 usable, 1 unclear, 5 not usable | 16 with a downloadable matrix |
-| NDE exemplars | 3 run: all 3 verified executable; 2 of 3 met every pre-declared expectation (see [`runs/exemplars/STATUS.md`](runs/exemplars/STATUS.md)) | 3 downloaded, none annotated yet (paused) |
+| NDE exemplars (3 each) | All 3 verified executable; 2 of 3 met every pre-declared expectation | All 3 verified executable, but only with a workaround (see [the known issue](#known-issue-celltypist-on-8192-or-more-cells)); 2 of 3 met every pre-declared expectation |
 
-The exemplar runs postdate the doc snapshot, which still says none has been run.
+The exemplars also turned up what appear to be swapped naive and memory B-cell labels in one public dataset (Zenodo 19581815). See [`runs/exemplars/EXEMPLARS.md`](runs/exemplars/EXEMPLARS.md).
 
 ## Using one of the MCP servers
 
@@ -134,6 +134,18 @@ Name the file, the comparison and an output folder. For example:
 
 The `claude mcp add` commands follow `claude mcp add --help` but were not run.
 
+### Known issue: CellTypist on 8,192 or more cells
+
+With majority voting on, `celltypist_annotate_cells` fails on any dataset of 8,192 or more cells with `AttributeError: 'csr_array' object has no attribute 'getnnz'`. At that size, scanpy 1.12.4 switches to an approximate neighbour search that calls a method the pinned scipy 1.18.1 no longer has. The build's tests used at most 2,638 cells, so they never reached it. The server has not been fixed yet.
+
+The workaround leaves the server unchanged: save a neighbour graph in the input file first, built with CellTypist's own recipe but exact neighbour search. CellTypist then uses that graph, and still runs its own over-clustering and majority voting. From `mcp-servers/celltypist`:
+
+```bash
+.venv/bin/python -I ../../runs/exemplars/scripts/add_neighbor_graph.py my_cells.h5ad my_cells_graph.h5ad
+```
+
+Then annotate `my_cells_graph.h5ad`. The details and candidate fixes are in [`runs/exemplars/celltypist/RUN_NOTES.md`](runs/exemplars/celltypist/RUN_NOTES.md).
+
 ## Layout
 
 | Path | Contents |
@@ -143,7 +155,7 @@ The `claude mcp add` commands follow `claude mcp add --help` but were not run.
 | [`mcp-servers/build/`](mcp-servers/build) | Helpers used while coordinating the Paper2MCP build, and its agent lifecycle log. |
 | [`runs/RESULTS.md`](runs/RESULTS.md) | Results of the first new-data runs (GSE52778 and PBMC 3k). |
 | [`runs/new-data/`](runs/new-data) | Prep scripts, the MCP stdio client (`scripts/mcp_call.py`), call plans, pre-declared expectations, results and tool outputs for those runs. |
-| [`runs/exemplars/`](runs/exemplars) | The same for the NDE exemplar runs, plus `STATUS.md`. |
+| [`runs/exemplars/`](runs/exemplars) | The same for the NDE exemplar runs, plus the full report (`EXEMPLARS.md`), `STATUS.md`, the scoring scripts and the CellTypist workaround. |
 | [`nde-search/`](nde-search) | NDE queries, search and source-check scripts, the full hit lists, the spot-check samples and verdicts, and the NDE and bio.tools records for both tools. |
 | [`min-samples/`](min-samples) | Tests of how few samples or cells each tool can handle. |
 | [`skills/nde-query/`](skills/nde-query) | A Claude Code skill for querying the NDE Discovery API. |
@@ -155,6 +167,7 @@ The `claude mcp add` commands follow `claude mcp add --help` but were not run.
 - **Data:**
   - downloaded datasets, intermediate `.h5ad` files and tutorial data;
   - the copies of the CollecTRI, PROGENy and Hallmark networks saved with each run;
+  - CellTypist's per-cell probability and decision matrices from the exemplar runs (about 490 MB); the per-cell predicted labels are included;
   - the verifiers' full result folders (about 580 MB).
 
   Data sources are public. Their accessions or URLs are in the plans, `STATUS.md` and the NDE results.

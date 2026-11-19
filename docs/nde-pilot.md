@@ -2,7 +2,7 @@
 
 *Follow-on to "Exploring Paper2Agent: from papers to working analysis tools", a companion Google Doc (not public; its results are summarised in [`runs/RESULTS.md`](../runs/RESULTS.md)). October 28, 2026.*
 
-> This is a Markdown snapshot of the working Google Doc as of 2026-10-28. The exemplar runs in [`runs/exemplars`](../runs/exemplars/STATUS.md) postdate it, so its statements that no exemplar has been run are out of date.
+> This is a Markdown snapshot of the working Google Doc as of 2026-10-30, after the exemplar runs. The full exemplar report, with per-dataset detail, is [`runs/exemplars/EXEMPLARS.md`](../runs/exemplars/EXEMPLARS.md).
 
 ## Summary
 
@@ -11,23 +11,10 @@ The companion doc shows that Paper2Agent's Paper2MCP workflow can turn a publish
 - **decoupleR**, which finds the transcription factors and pathways that change between two groups of bulk RNA-seq samples;
 - **CellTypist**, which assigns a cell type to every cell in a single-cell RNA-seq dataset.
 
-Each tool comes with an explicit input contract: the kind of data it needs. Matching those contracts against the NIAID Data Ecosystem (NDE) lets NDE add a layer of annotation to every dataset that fits. That annotation would say three things:
+Each tool comes with an explicit input contract: the kind of data it needs. Matching those contracts against the NIAID Data Ecosystem (NDE) lets NDE add a layer of annotation to every dataset that fits, indicating the set of compatible tools. NDE holds 34,275 tool records and 5.7 million dataset records, and almost nothing connects them. A Paper2MCP server fills that gap. It is a runnable, tested form of the tool, and its input contract is the missing description of the data the tool needs. That gives a chain NDE could record and display: **tool record → MCP server → compatible datasets**.
 
-- the dataset can be analysed with this tool;
-- the tool has been run on it;
-- what the run found, such as regulator activity for the dataset's comparison or a cell-type label for every cell.
-
-The two vignettes below follow each tool from its record in NDE's Computational Tools to the NDE datasets it could analyse. The approach scales with the number of compatible datasets, so the searches use only the filters each tool truly requires.
-
-- **decoupleR:** 48,684 human bulk RNA-seq series in NDE have at least 3 samples. Another 44,159 mouse series could be added: decoupleR can translate its networks to mouse, and the server already accepts a saved network file.
-  - In a random sample of 20, 14 could be analysed now, 1 was unclear and 5 could not.
-  - If the sample is representative, that suggests roughly 23,000–42,000 runnable human series.
-- **CellTypist:** 117,912 NDE records describe single-cell RNA-seq.
-  - In a random sample of 20 human-tagged records, 16 had a downloadable expression matrix in a standard format.
-  - None was a ready-to-use AnnData file, so a routine conversion step is needed.
-- **Exemplars:** we picked a handful of datasets by hand for each tool. All of them fall inside these searches, and they confirm that the searches return datasets the tools can use. None of them has been run yet.
-
-NDE's tool records and dataset records are barely linked today. MCP servers with input contracts could link them, and file-level descriptions in the style of Croissant would make the matching more accurate.
+- **On a tool record:** the servers that wrap it, and how many datasets are predicted compatible, verified executable and verified sensible.
+- **On a dataset record:** the tools predicted to fit it, the ones that have been run, and what they found.
 
 ## The idea: tools with input contracts, matched against NDE metadata
 
@@ -120,18 +107,23 @@ The usable designs were varied: drug vs vehicle, gene knockdown vs control, stem
 
 ### Confirm with exemplars
 
-These five were picked by hand from the earlier infection search. All fall inside the broader search above, and all have NCBI-generated raw counts. None has been run yet.
+We ran three of the five candidates on October 29, 2026, keeping to three exemplars per tool. Before each run we wrote down what a correct result should show, drawing on the generating study and on known biology. Each run used the delivered server, freshly installed from its ZIP and called over MCP. The only adaptation needed was to use NCBI's raw counts with groups read from the GEO sample sheet. Each dataset took about two minutes.
 
-| Dataset | System and comparison | Samples and design | Expected signals (hypotheses) |
+**Tiers: 3 of 3 verified executable; 2 of 3 verified sensible.**
+
+| Dataset | Design | Result | Tier reached |
 |---|---|---|---|
-| **GSE164287** (top pick) | *M. tuberculosis* H37Rv vs uninfected, primary human monocyte-derived macrophages, 48 h | 8: 4 donors × 2 conditions, paired | NF-κB transcription factors (NFKB1, RELA); PROGENy NFkB and TNFa; Hallmark TNFα-via-NF-κB and inflammatory response up |
-| **GSE193977** | Chikungunya virus vs uninfected, monocyte-derived macrophages, 6 h and 24 h | 12: 4 donors × 3 conditions; 24 h vs uninfected uses 8, paired | STAT1, STAT2 and IRF factors; PROGENy JAK-STAT; Hallmark interferon-α and -γ responses up |
-| **GSE128661** | *Aspergillus fumigatus* vs uninfected, monocyte-derived macrophages, 2 h and 6 h | 9: 3 donors × 3 conditions; 6 h vs uninfected uses 6, paired | Early NF-κB/TNF response, stronger at 6 h than 2 h |
-| **GSE153970** | SARS-CoV-2 vs mock, primary human airway epithelial cultures, 48 h | 6: 3 vs 3, unpaired | Interferon (STAT/IRF) and inflammatory signalling. The GEO summary reports cytokine and chemokine induction, including IL-6. |
-| **GSE198542** | Zika virus vs mock, stem-cell-derived macrophages from an IFNAR2-deficient patient and from healthy controls | 12: 2 genotypes × 2 conditions × 3; run as two separate 3 vs 3 comparisons | Interferon/STAT activity in control cells, absent or much weaker in IFNAR2-deficient cells. This is a built-in negative control. |
+| **GSE164287**: *M. tuberculosis* vs uninfected macrophages, 48 h | 4 donors, paired | All 4 expectations met. NFKB1 and RELA ranked 1st and 3rd of 624 transcription factors. PROGENy NF-κB and TNFα, and Hallmark TNFα-via-NF-κB and inflammatory response, were up. IL1B, IL6, CXCL8 and PTGS2 were induced. | Verified sensible |
+| **GSE153970**: SARS-CoV-2 vs mock airway epithelium, 48 h | 3 vs 3 | All 4 expectations met. NFKB1 ranked 1st, RELA 9th and ATF4 20th of 664. IL6, TNF and CXCL8 were induced, with no interferon response. | Verified sensible |
+| **GSE198542**: Zika vs mock, control and IFNAR2-deficient macrophages | 3 vs 3 per genotype | A strong interferon (ISGF3) response in control cells met all 3 expectations there. The negative control failed as written: ISGF3 activity in deficient cells was 55% of control (the threshold was below 50%), and MX1's fold change was as large as in control cells. | Verified executable |
+
+- **One hypothesis was corrected before the run.** The earlier GSE153970 hypothesis expected interferon signalling. The generating study reports "a complete lack of a type I or III interferon response" ([Vanderheiden et al. 2020](https://doi.org/10.1128/JVI.00985-20)). We changed the expectation to inflammation without interferon, and the data agreed.
+- **Why the negative control failed.** Checked after scoring: in infected cells, interferon-stimulated genes are 24 to 276 times lower in IFNAR2-deficient cells (MX1: 83 vs 3,097 counts per million). The defect the study describes is in the data. But the deficient cells' uninfected baseline is near zero, so a fold change within each genotype hides it. A negative control like this needs a readout on absolute expression, or a genotype-by-infection interaction.
+- **Other signals, reported but not scored.** Tuberculosis infection also raised a type I interferon signature, as expected for this pathogen.
 
 **Set aside:**
 
+- **GSE193977 and GSE128661:** to keep to three exemplars. Each repeats a case already covered (virus in macrophages with interferon; NF-κB in macrophages).
 - **GSE98665:** one sample per condition and time point, and no raw counts.
 - **GSE279463:** no NCBI raw counts, so its raw files would need custom processing.
 
@@ -203,38 +195,35 @@ That gap is the point. CellTypist would add consistent cell-type labels to datas
 
 ### Confirm with exemplars
 
-These four were picked by hand from an earlier search for labelled immune single-cell data. All fall inside the broader search above. None has been run yet.
+We ran three of the four candidates on October 29–30, 2026, keeping to three exemplars per tool. Before each run we wrote down which CellTypist label counts as a match for each author label. Agreement is scored with CellTypist's broad immune model (Immune_All_High) with majority voting. Each run used the delivered server, freshly installed from its ZIP and called over MCP.
 
-| Dataset | Contents | Labels | Status |
+**Tiers: 3 of 3 verified executable, but only with a workaround; 2 of 3 verified sensible.**
+
+| Dataset | Cells and author labels | Agreement with author labels | Tier reached |
 |---|---|---|---|
-| **Zenodo 20988712** (top pick; CC BY 4.0) | COVID-19 and healthy PBMC from two source studies. 29,989 cells × 14,881 genes, 8 donors (4 COVID-19, 4 healthy). Raw integer counts with gene symbols. 94 MB. | 5 lineages and 26 cluster labels; donor and severity columns | **Opened and checked** |
-| **Zenodo 19581815** (CC BY 4.0) | Healthy-donor PBMC from 10x Genomics' Multiome PBMC 10k. 9,631 cells × 29,095 genes. Raw integer counts. 51 MB. | 19 fine-grained labels from label transfer against the Hao et al. 2021 PBMC atlas | **Opened and checked** |
-| **GEO GSE206289** | PBMC from SARS-CoV-2-infected infants (26) and matched controls (14), per the GEO description. A 1.0 GB .h5ad. | Not yet checked | Not opened |
-| **GEO GSE233321** | PBMC from 167 healthy people aged 2 months to 105 years, per the GEO description. One file per cell population. | Not yet checked | Not opened |
+| **Zenodo 20988712**: COVID-19 and healthy PBMC | 29,989 cells, 8 donors; 5 lineages | 94.5% overall. T cells 97.5%, monocytes 99.3%, B cells 87.4%, megakaryocytes 85.1%, neutrophils 0% | Verified executable |
+| **Zenodo 19581815**: healthy-donor PBMC (10x Multiome 10k) | 9,631 cells; 19 labels transferred from the Hao et al. 2021 atlas | 99.2% overall; at least 86.7% for every label with 50 or more cells. Fine-grained model (Immune_All_Low): 87.7% | Verified sensible |
+| **GEO GSE206289**: infants with COVID-19 and controls | 203,402 cells, 40 donors; 40 subclusters grouped into 10 lineages | 99.1% overall; at least 87.5% for every lineage; 99% or more in each of the 5 interferon-high clusters | Verified sensible |
+
+- **The server as delivered failed on all three.** With majority voting on, it fails on any dataset of 8,192 cells or more. At that size, scanpy switches to an approximate neighbour search that calls a function the pinned scipy release no longer has. The tests in the companion doc used at most 2,638 cells, so they never reached it. We worked around it without changing the server: a neighbour graph, built with CellTypist's own recipe, was saved in each input file. The server package still needs a fix, and a test at this scale.
+- **Other adaptation.**
+  - The two Zenodo files held raw counts and were normalised to CellTypist's input format.
+  - GSE206289 was already normalised (a 1.1 GB download, 4.9 GB uncompressed). It was split by donor into four batches of about 51,000 cells to limit memory.
+  - Each annotation call took under a minute.
+- **The neutrophil miss.** CellTypist called most of the 502 cells the authors labelled neutrophils monocytes. Checked after scoring: on standard markers, those cells look like the authors' monocytes. They also express HLA-DR, which mature neutrophils do not, so the authors' label is itself uncertain. The demo file also leaves out the main neutrophil granule genes, so neither call can be checked on the strongest markers.
+- **A label error in public data.** In Zenodo 19581815, CellTypist's fine-grained model called the deposited "Naive B" cells memory B cells, and the "Memory B" cells naive. Marker genes agree with CellTypist. The "Memory B" cells are IgD-positive, TCL1A-positive and CD27-negative, a naive profile; the "Naive B" cells express class-switched antibody genes. The deposited labels appear to be swapped.
+- **Interferon state did not confuse lineage calls.** The GSE206289 authors report that most infant cell types switch to an interferon-high state. Lineage agreement in those clusters was as high as elsewhere.
 
 **Set aside:**
 
+- GSE233321, to keep to three exemplars: one file per cell population, 1–12 GB each;
 - one dataset with no labels or sample metadata;
 - one with only normalised values;
 - three germinal-centre B-cell sets of 0.6–9.6 GB per file;
 - one 12.7 GB archive;
 - two lung and airway atlases that likely overlap with CellTypist's training data.
 
-## What it means for NDE
-
-### Linking Computational Tools to MCP servers to datasets
-
-NDE holds 34,275 tool records and 5.7 million dataset records, and almost nothing connects them. On October 28, 21 dataset records pointed to a tool and no tool record pointed to a dataset. Most tool records don't say what data the tool takes (4,107 list input data types), and dataset records don't say what could be run on them. Both vignettes started from a tool record that could not answer "which datasets does this fit?"
-
-A Paper2MCP server fills that gap. It is a runnable, tested form of the tool, and its input contract is the missing description of the data the tool needs. That gives a chain NDE could record and display: **tool record → MCP server → compatible datasets → results**.
-
-- **On a tool record:** the servers that wrap it, and how many datasets are predicted compatible, verified executable and verified sensible.
-- **On a dataset record:** the tools predicted to fit it, the ones that have been run, and what they found.
-- **Results as searchable metadata:** cell-type labels and regulator activities would let people search for datasets containing a given cell type, or comparisons in which a given regulator is activated.
-- **More precise tool records:** the decoupleR record describes the R package, while the server wraps the Python one; neither the Python package nor PyDESeq2 has a record, and the CellTypist record lacks a paper, version and license. Links from servers to tools need records for the exact implementation and version that was run.
-- **More tools:** the two tool searches above returned 75 tools for transcription-factor activity and 153 for cell-type annotation. Each one with public code and tutorials is a candidate for the same treatment.
-
-### Croissant-style annotations for more accurate matching
+## Croissant-style annotations for more accurate matching
 
 Today "predicted compatible" rests on dataset-level metadata, and the spot checks show where that falls short:
 
