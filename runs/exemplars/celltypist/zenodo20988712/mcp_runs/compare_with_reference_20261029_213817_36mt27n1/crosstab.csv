@@ -1,0 +1,6 @@
+large,B cells,DC,ETP,Erythroid,HSC/MPP,ILC,Megakaryocytes/platelets,Monocytes,Plasma cells,T cells,pDC
+B,1962,5,33,0,26,6,1,140,1347,52,214
+Megakaryocyte,0,2,0,22,18,7,968,13,19,89,0
+Mono,0,1433,1,1,24,0,2,5462,6,12,15
+Neutrophil,0,17,0,1,0,4,0,431,49,0,0
+T,2,9,21,27,194,5480,0,80,107,11684,3

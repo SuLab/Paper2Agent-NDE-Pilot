@@ -1,0 +1,319 @@
+{
+ "expectations": {
+  "E1": {
+   "pass": true,
+   "evidence": {
+    "overall": 0.991
+   }
+  },
+  "E2": {
+   "pass": true,
+   "evidence": {
+    "per_group": {
+     "B": {
+      "agreement": 0.9963,
+      "cells": 30119
+     },
+     "Eryth": {
+      "agreement": 0.875,
+      "cells": 56
+     },
+     "HSC": {
+      "agreement": 0.9246,
+      "cells": 305
+     },
+     "Mgk": {
+      "agreement": 0.9755,
+      "cells": 408
+     },
+     "Mono": {
+      "agreement": 0.9952,
+      "cells": 22893
+     },
+     "NK": {
+      "agreement": 0.9855,
+      "cells": 13403
+     },
+     "PC": {
+      "agreement": 0.9743,
+      "cells": 544
+     },
+     "T": {
+      "agreement": 0.9901,
+      "cells": 134848
+     },
+     "cDC": {
+      "agreement": 0.9386,
+      "cells": 440
+     },
+     "pDC": {
+      "agreement": 0.9896,
+      "cells": 386
+     }
+    },
+    "below_bar": []
+   }
+  },
+  "E3": {
+   "pass": true,
+   "evidence": {
+    "C4_ISGhi_CD4_T": {
+     "agreement": 0.9993,
+     "cells": 16874
+    },
+    "C9_ISGhi_CD4_T": {
+     "agreement": 0.9962,
+     "cells": 10830
+    },
+    "C15_ISGhi_CD14_mono": {
+     "agreement": 0.9975,
+     "cells": 5917
+    },
+    "C17_ISGhi_B": {
+     "agreement": 0.9911,
+     "cells": 4850
+    },
+    "C18_ISGhi_CD8_T": {
+     "agreement": 0.9988,
+     "cells": 2535
+    }
+   }
+  }
+ },
+ "verified_sensible": true,
+ "report_only": {
+  "per_lineage": {
+   "B": {
+    "agreement": 0.9963,
+    "cells": 30119
+   },
+   "Eryth": {
+    "agreement": 0.875,
+    "cells": 56
+   },
+   "HSC": {
+    "agreement": 0.9246,
+    "cells": 305
+   },
+   "Mgk": {
+    "agreement": 0.9755,
+    "cells": 408
+   },
+   "Mono": {
+    "agreement": 0.9952,
+    "cells": 22893
+   },
+   "NK": {
+    "agreement": 0.9855,
+    "cells": 13403
+   },
+   "PC": {
+    "agreement": 0.9743,
+    "cells": 544
+   },
+   "T": {
+    "agreement": 0.9901,
+    "cells": 134848
+   },
+   "cDC": {
+    "agreement": 0.9386,
+    "cells": 440
+   },
+   "pDC": {
+    "agreement": 0.9896,
+    "cells": 386
+   }
+  },
+  "lineages_below_50_cells": {},
+  "per_cell_no_voting_overall": 0.986,
+  "agreement_infected_vs_control": {
+   "pCov": 0.9876,
+   "pHC": 0.9965
+  },
+  "agreement_by_chunk": {
+   "chunk0": 0.985,
+   "chunk1": 0.9924,
+   "chunk2": 0.9926,
+   "chunk3": 0.994
+  },
+  "high_top_labels_per_annotated_cluster": {
+   "C0_CD4_T": {
+    "T cells": 27890,
+    "B cells": 4,
+    "HSC/MPP": 1
+   },
+   "C1_B": {
+    "B cells": 14898,
+    "T cells": 18,
+    "Monocytes": 9
+   },
+   "C2_CD4_T": {
+    "T cells": 175
+   },
+   "C3_CD4_T": {
+    "T cells": 17447,
+    "HSC/MPP": 3,
+    "Monocytes": 2
+   },
+   "C4_ISGhi_CD4_T": {
+    "T cells": 16862,
+    "B cells": 9,
+    "HSC/MPP": 1
+   },
+   "C5_CD4_T": {
+    "T cells": 15675
+   },
+   "C6_CD8_T": {
+    "T cells": 14409,
+    "B cells": 5
+   },
+   "C7_CD14_mono": {
+    "Monocytes": 10917,
+    "DC": 502,
+    "ILC": 8
+   },
+   "C8_CD16_NK": {
+    "ILC": 11024,
+    "T cells": 78,
+    "Monocytes": 32
+   },
+   "C9_ISGhi_CD4_T": {
+    "T cells": 10789,
+    "B cells": 27,
+    "ILC": 12
+   },
+   "C10_B": {
+    "B cells": 10303,
+    "T cells": 15,
+    "B-cell lineage": 9
+   },
+   "C11_CD4_T": {
+    "T cells": 11195,
+    "ILC": 13,
+    "B cells": 2
+   },
+   "C12_CD8_T": {
+    "T cells": 10405,
+    "B cells": 17,
+    "Monocytes": 12
+   },
+   "C13_CD16_mono": {
+    "Monocytes": 5982,
+    "B cells": 5
+   },
+   "C14_CD4_T": {
+    "T cells": 365
+   },
+   "C15_ISGhi_CD14_mono": {
+    "Monocytes": 5902,
+    "ILC": 7,
+    "B cells": 3
+   },
+   "C16_GzK_CD8_Tcells": {
+    "T cells": 4944,
+    "ILC": 100,
+    "Monocytes": 12
+   },
+   "C17_ISGhi_B": {
+    "B cells": 4807,
+    "T cells": 36,
+    "Monocytes": 5
+   },
+   "C18_ISGhi_CD8_T": {
+    "T cells": 2532,
+    "B cells": 2,
+    "ILC": 1
+   },
+   "C20_XCL1_NK": {
+    "ILC": 2184,
+    "T cells": 70,
+    "B cells": 2
+   },
+   "C21_CTLs": {
+    "ILC": 1022,
+    "T cells": 829,
+    "Plasma cells": 45
+   },
+   "C22_Mgk": {
+    "Megakaryocytes/platelets": 414,
+    "HSC/MPP": 282,
+    "Monocytes": 13
+   },
+   "C23_Eryth": {
+    "Erythroid": 49,
+    "T cells": 5,
+    "Monocytes": 1
+   },
+   "C24_PCs_pDC": {
+    "Plasma cells": 530,
+    "pDC": 382,
+    "T cells": 10
+   }
+  },
+  "high_top_labels_per_lineage": {
+   "B": {
+    "B cells": 30008,
+    "T cells": 69,
+    "Monocytes": 21
+   },
+   "Eryth": {
+    "Erythroid": 49,
+    "T cells": 5,
+    "Monocytes": 1
+   },
+   "HSC": {
+    "HSC/MPP": 282,
+    "Megakaryocytes/platelets": 16,
+    "Monocytes": 3
+   },
+   "Mgk": {
+    "Megakaryocytes/platelets": 398,
+    "Monocytes": 10
+   },
+   "Mono": {
+    "Monocytes": 22782,
+    "DC": 90,
+    "B cells": 8
+   },
+   "NK": {
+    "ILC": 13208,
+    "T cells": 148,
+    "Monocytes": 34
+   },
+   "PC": {
+    "Plasma cells": 530,
+    "T cells": 10,
+    "B cells": 2
+   },
+   "T": {
+    "T cells": 133517,
+    "ILC": 1153,
+    "B cells": 86
+   },
+   "cDC": {
+    "DC": 413,
+    "Monocytes": 19,
+    "ILC": 8
+   },
+   "pDC": {
+    "pDC": 382,
+    "Monocytes": 2,
+    "B cells": 2
+   }
+  },
+  "annotate_call_summaries": {
+   "annotate_high_chunk0": {
+    "n_cells": 50725
+   },
+   "annotate_high_chunk1": {
+    "n_cells": 50995
+   },
+   "annotate_high_chunk2": {
+    "n_cells": 50644
+   },
+   "annotate_high_chunk3": {
+    "n_cells": 51038
+   }
+  }
+ }
+}

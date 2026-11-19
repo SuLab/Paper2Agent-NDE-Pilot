@@ -1,0 +1,295 @@
+cell_type,rank,gene
+Age-associated B cells,1,HCK
+Age-associated B cells,2,EBI3
+Age-associated B cells,3,FGR
+Alveolar macrophages,1,IFI30
+Alveolar macrophages,2,MRC1
+Alveolar macrophages,3,RND3
+B cells,1,HBG2
+B cells,2,HLA-DQA2
+B cells,3,HBA2
+CD16+ NK cells,1,FCER1G
+CD16+ NK cells,2,GNLY
+CD16+ NK cells,3,TYROBP
+CD16- NK cells,1,TYROBP
+CD16- NK cells,2,LDB2
+CD16- NK cells,3,CCL3
+CD8a/a,1,CD27
+CD8a/a,2,NUCB2
+CD8a/a,3,LEF1
+CD8a/b(entry),1,CD1E
+CD8a/b(entry),2,ITM2A
+CD8a/b(entry),3,SATB1
+CMP,1,AL136456.1
+CMP,2,SCART1
+CMP,3,SIGLEC17P
+CRTAM+ gamma-delta T cells,1,KLRD1
+CRTAM+ gamma-delta T cells,2,ITGAD
+CRTAM+ gamma-delta T cells,3,TYROBP
+Classical monocytes,1,MARC1
+Classical monocytes,2,AC020656.1
+Classical monocytes,3,S100A9
+Cycling B cells,1,DTX2P1-UPK3BP1-PMS2P11
+Cycling B cells,2,BX640514.2
+Cycling B cells,3,AL136456.1
+Cycling DCs,1,MMP12
+Cycling DCs,2,FTH1P8
+Cycling DCs,3,MIR600HG
+Cycling NK cells,1,PCLAF
+Cycling NK cells,2,IGKC
+Cycling NK cells,3,AC022126.1
+Cycling T cells,1,PCLAF
+Cycling T cells,2,AL136456.1
+Cycling T cells,3,BASP1-AS1
+Cycling gamma-delta T cells,1,SYCP1
+Cycling gamma-delta T cells,2,XCR1
+Cycling gamma-delta T cells,3,AC123595.1
+Cycling monocytes,1,SOX17
+Cycling monocytes,2,TRBV10-1
+Cycling monocytes,3,AC111006.1
+DC,1,FCER1A
+DC,2,GPX1
+DC,3,RGS1
+DC precursor,1,PCLAF
+DC precursor,2,RNASE2
+DC precursor,3,ANKRD34B
+DC1,1,CLEC9A
+DC1,2,WFDC21P
+DC1,3,AC005614.1
+DC2,1,JAML
+DC2,2,RPL41
+DC2,3,PRDM16
+DC3,1,AL136456.1
+DC3,2,FCER1A
+DC3,3,AC006115.2
+Double-negative thymocytes,1,PTCRA
+Double-negative thymocytes,2,IGLL1
+Double-negative thymocytes,3,CD99
+Double-positive thymocytes,1,SMPD3
+Double-positive thymocytes,2,SH3TC1
+Double-positive thymocytes,3,CD1B
+ELP,1,FMO2
+ELP,2,AC005614.1
+ELP,3,NPTX2
+ETP,1,ACY3
+ETP,2,AC067945.4
+ETP,3,FCRL4
+Early MK,1,CCDC175
+Early MK,2,AC098614.1
+Early MK,3,LINC01644
+Early erythroid,1,FAM178B
+Early erythroid,2,TRAV24
+Early erythroid,3,AC234582.1
+Early lymphoid/T lymphoid,1,HBG2
+Early lymphoid/T lymphoid,2,HBA2
+Early lymphoid/T lymphoid,3,ATP5F1E
+Endothelial cells,1,RAMP3
+Endothelial cells,2,SELE
+Endothelial cells,3,ACKR1
+Epithelial cells,1,PAX1
+Epithelial cells,2,FOXN1
+Epithelial cells,3,ASCL1
+Erythrocytes,1,RP11-797H7.5
+Erythrocytes,2,CTA-392E5.1
+Erythrocytes,3,CTA-363E6.6
+Erythrophagocytic macrophages,1,SELENOP
+Erythrophagocytic macrophages,2,IFI30
+Erythrophagocytic macrophages,3,CCL24
+Fibroblasts,1,DPT
+Fibroblasts,2,SMOC2
+Fibroblasts,3,SFRP1
+Follicular B cells,1,MT-RNR2
+Follicular B cells,2,IGHA1
+Follicular B cells,3,JCHAIN
+Follicular helper T cells,1,KLRB1
+Follicular helper T cells,2,CH25H
+Follicular helper T cells,3,MAF
+GMP,1,NRG4
+GMP,2,FOXH1
+GMP,3,AC020978.7
+Germinal center B cells,1,AC022126.1
+Germinal center B cells,2,CTAG2
+Germinal center B cells,3,LINC02029
+Granulocytes,1,AC009226.1
+Granulocytes,2,CTAG2
+Granulocytes,3,ADCYAP1
+HSC/MPP,1,AVP
+HSC/MPP,2,SPINK2
+HSC/MPP,3,AC005614.1
+Hofbauer cells,1,CGA
+Hofbauer cells,2,PAGE4
+Hofbauer cells,3,XAGE3
+ILC,1,AREG
+ILC,2,AC006115.2
+ILC,3,IL7R
+ILC precursor,1,RBM24
+ILC precursor,2,HUNK
+ILC precursor,3,AC022126.1
+ILC1,1,LINC01013
+ILC1,2,AC022126.1
+ILC1,3,FOXH1
+ILC2,1,AL731577.2
+ILC2,2,SYCP1
+ILC2,3,RPS3AP34
+ILC3,1,AL136456.1
+ILC3,2,AC244502.1
+ILC3,3,GATA3-AS1
+Intermediate macrophages,1,AC092484.1
+Intermediate macrophages,2,PAGE5
+Intermediate macrophages,3,AC079753.2
+Intestinal macrophages,1,STAB1
+Intestinal macrophages,2,RP11-589C21.6
+Intestinal macrophages,3,AC022126.1
+Kidney-resident macrophages,1,OR2A25
+Kidney-resident macrophages,2,AC022126.1
+Kidney-resident macrophages,3,TRBV10-2
+Kupffer cells,1,TIMD4
+Kupffer cells,2,SNORD3D
+Kupffer cells,3,CETP
+Large pre-B cells,1,IGLL1
+Large pre-B cells,2,VPREB1
+Large pre-B cells,3,LINC01483
+Late erythroid,1,LINC01644
+Late erythroid,2,IFIT1B
+Late erythroid,3,RP11-589C21.6
+MAIT cells,1,KLRB1
+MAIT cells,2,CEBPD
+MAIT cells,3,GZMK
+MEMP,1,CTAG2
+MEMP,2,TRBV10-2
+MEMP,3,AC067945.4
+MNP,1,MTRNR2L10
+MNP,2,AC022126.1
+MNP,3,LINC01644
+Macrophages,1,GNLY
+Macrophages,2,FTL
+Macrophages,3,C1QA
+Mast cells,1,AL157895.1
+Mast cells,2,TPSAB1
+Mast cells,3,CPA3
+Megakaryocyte precursor,1,FCRL4
+Megakaryocyte precursor,2,LINC01644
+Megakaryocyte precursor,3,AC108879.1
+Megakaryocyte-erythroid-mast cell progenitor,1,FCER1A
+Megakaryocyte-erythroid-mast cell progenitor,2,HBD
+Megakaryocyte-erythroid-mast cell progenitor,3,SIGLEC17P
+Megakaryocytes/platelets,1,AL157895.1
+Megakaryocytes/platelets,2,LY6G6F-LY6G6D
+Megakaryocytes/platelets,3,AL354892.2
+Memory B cells,1,RPS17
+Memory B cells,2,MS4A1
+Memory B cells,3,CD74
+Memory CD4+ cytotoxic T cells,1,GZMK
+Memory CD4+ cytotoxic T cells,2,GZMA
+Memory CD4+ cytotoxic T cells,3,TRBV10-2
+Mid erythroid,1,AC018754.1
+Mid erythroid,2,RP11-1275H24.3
+Mid erythroid,3,TRBV10-2
+Migratory DCs,1,ENTHD1
+Migratory DCs,2,IGKJ5
+Migratory DCs,3,AL136456.1
+Mono-mac,1,KLRB1
+Mono-mac,2,NKG7
+Mono-mac,3,HLA-DRA
+Monocyte precursor,1,RETN
+Monocyte precursor,2,FCN1
+Monocyte precursor,3,CD207
+Monocytes,1,TYROBP
+Monocytes,2,FTL
+Monocytes,3,IGKC
+Myelocytes,1,LYZ
+Myelocytes,2,MT-RNR2
+Myelocytes,3,FTH1
+NK cells,1,NKG7
+NK cells,2,GNLY
+NK cells,3,CST3
+NKT cells,1,NKG7
+NKT cells,2,PRDM16
+NKT cells,3,TRDV2
+Naive B cells,1,TCL1A
+Naive B cells,2,IGHD
+Naive B cells,3,YBX3
+Neutrophil-myeloid progenitor,1,MS4A3
+Neutrophil-myeloid progenitor,2,MPO
+Neutrophil-myeloid progenitor,3,KCNE5
+Neutrophils,1,RP11-589C21.6
+Neutrophils,2,AC022126.1
+Neutrophils,3,PAGE5
+Non-classical monocytes,1,HES4
+Non-classical monocytes,2,MS4A7
+Non-classical monocytes,3,AL136456.1
+Plasma cells,1,DUSP26
+Plasma cells,2,JCHAIN
+Plasma cells,3,MZB1
+Plasmablasts,1,HIST1H3G
+Plasmablasts,2,AC092902.4
+Plasmablasts,3,FOXH1
+Pre-pro-B cells,1,VPREB1
+Pre-pro-B cells,2,AL136456.1
+Pre-pro-B cells,3,AC017104.6
+Pro-B cells,1,VPREB1
+Pro-B cells,2,DNTT
+Pro-B cells,3,CTAG2
+Proliferative germinal center B cells,1,PCLAF
+Proliferative germinal center B cells,2,OSTN-AS1
+Proliferative germinal center B cells,3,GLYATL2
+Promyelocytes,1,PRTN3
+Promyelocytes,2,AL731577.2
+Promyelocytes,3,ELANE
+Regulatory T cells,1,MS4A6A
+Regulatory T cells,2,RGS1
+Regulatory T cells,3,RTKN2
+Small pre-B cells,1,AL731577.2
+Small pre-B cells,2,AC092902.4
+Small pre-B cells,3,CD79B
+T(agonist),1,HLA-B
+T(agonist),2,SMS
+T(agonist),3,COTL1
+Tcm/Naive cytotoxic T cells,1,CD8B
+Tcm/Naive cytotoxic T cells,2,LINC02446
+Tcm/Naive cytotoxic T cells,3,CD8A
+Tcm/Naive helper T cells,1,IGFBP1
+Tcm/Naive helper T cells,2,EEF1G
+Tcm/Naive helper T cells,3,TSHZ2
+Tem/Effector helper T cells,1,ANXA1
+Tem/Effector helper T cells,2,KLF2
+Tem/Effector helper T cells,3,S100A4
+Tem/Effector helper T cells PD1+,1,RP11-1070N10.3
+Tem/Effector helper T cells PD1+,2,TCL1B
+Tem/Effector helper T cells PD1+,3,LINC02100
+Tem/Temra cytotoxic T cells,1,GZMH
+Tem/Temra cytotoxic T cells,2,GNLY
+Tem/Temra cytotoxic T cells,3,MT-ND3
+Tem/Trm cytotoxic T cells,1,GZMK
+Tem/Trm cytotoxic T cells,2,CCL5
+Tem/Trm cytotoxic T cells,3,CD8A
+Transitional B cells,1,MIR1244-2
+Transitional B cells,2,AC067945.4
+Transitional B cells,3,SYCP1
+Transitional DC,1,SCT
+Transitional DC,2,SYCP1
+Transitional DC,3,AC108879.1
+Transitional NK,1,GNLY
+Transitional NK,2,SYCP1
+Transitional NK,3,CMC1
+Treg(diff),1,S100A4
+Treg(diff),2,HLA-B
+Treg(diff),3,RPS26
+Trm cytotoxic T cells,1,CCL5
+Trm cytotoxic T cells,2,CD8A
+Trm cytotoxic T cells,3,CD8B
+Type 1 helper T cells,1,CCL5
+Type 1 helper T cells,2,KLRB1
+Type 1 helper T cells,3,DUSP2
+Type 17 helper T cells,1,ANXA1
+Type 17 helper T cells,2,CEBPD
+Type 17 helper T cells,3,S100A4
+gamma-delta T cells,1,KIR2DL4
+gamma-delta T cells,2,KLRC2
+gamma-delta T cells,3,FCRL4
+pDC,1,SCT
+pDC,2,AC007381.1
+pDC,3,LRRC26
+pDC precursor,1,MYBPH
+pDC precursor,2,AC111006.1
+pDC precursor,3,AC022126.1

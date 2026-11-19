@@ -1,0 +1,20 @@
+{
+  "declared_at": "2026-10-30T04:21:27Z",
+  "declared_before": "any CellTypist annotation of this dataset (only the author obs columns and the two models' label lists had been read)",
+  "dataset": "Zenodo 10.5281/zenodo.21019419 (concept 20988712), test_RNA.h5ad: COVID-19 and healthy PBMC, 29,989 cells x 14,881 genes, 8 donors (4 CoV, 4 HD) from two source studies (batch Wilk / Aruna); raw integer counts",
+  "reference_key": "large (5 author lineages: T, Mono, B, Megakaryocyte, Neutrophil)",
+  "metric": "fraction of cells in each author lineage whose Immune_All_High majority-voting label is in the accepted set; overall = cell-weighted mean",
+  "accepted_high_labels": {
+    "T": ["T cells", "ILC"],
+    "Mono": ["Monocytes", "DC", "pDC"],
+    "B": ["B cells", "Plasma cells"],
+    "Megakaryocyte": ["Megakaryocytes/platelets"],
+    "Neutrophil": ["Granulocytes", "Myelocytes", "Promyelocytes"]
+  },
+  "rationale": "The author lineages have no NK, DC, pDC or plasma-cell category, so those cells must sit inside T, Mono and B; the CellTypist labels for them are accepted in the conventional parent lineage. Granulocyte-lineage labels are all accepted for Neutrophil because COVID-19 PBMC contain immature neutrophils.",
+  "expectations": [
+    {"id": "E1", "claim": "overall agreement >= 90%"},
+    {"id": "E2", "claim": "every author lineage with >= 50 cells has agreement >= 70%"},
+    {"id": "R1", "claim": "Report only: per-lineage agreement without majority voting; agreement by batch (Wilk vs Aruna) and by disease (CoV vs HD); the 26 author 'celltype' clusters against Immune_All_Low labels; per-donor fraction of Immune_All_Low 'Plasmablasts' + 'Plasma cells' in CoV vs HD (plasmablast expansion was reported in COVID-19, but this is a demo subset whose sampling scheme is unknown, so it is not scored); number of model features overlapping the 14,881 genes"}
+  ]
+}

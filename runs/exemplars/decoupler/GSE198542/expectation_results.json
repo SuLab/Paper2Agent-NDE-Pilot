@@ -337,7 +337,7 @@
  "post_hoc_not_scored": {
   "added_after_scoring": "2026-10-29, after E4 failed; does not change the pass/fail result",
   "observation": "Mean CPM of ISGF3-dependent genes in ZIKV-infected cells, WT vs IFNAR2-deficient: MX1 3097 vs 83, MX2 804 vs 23, OAS1 973 vs 41, IFI27 310 vs 3.9, IFI44L 635 vs 2.3, RSAD2 2704 vs 17. Mock baselines are near zero in IFNAR2-deficient cells (MX1 7.4 vs 387 CPM), so a large log2 fold change in MUT (MX1 +3.6) comes from a very low baseline.",
-  "interpretation": "Absolute ISG expression after infection is 20-100x lower in IFNAR2-deficient cells, consistent with the paper's 'profound defect of IFN-I signalling'. The pre-declared E4 readouts (fold change and contrast-wise ulm scores) compare each genotype to its own mock, so they miss a defect that also lowers the baseline. Residual MX1 induction in MUT may come from IFN-lambda (IFNL1 induced, IFNLR1 at ~7 CPM): hypothesis, not tested.",
+  "interpretation": "Absolute ISG expression after infection is 24-276x lower in IFNAR2-deficient cells (MX1 37x, MX2 35x, OAS1 24x, IFI27 80x, IFI44L 276x, RSAD2 158x), consistent with the paper's 'profound defect of IFN-I signalling'. The pre-declared E4 readouts (fold change and contrast-wise ulm scores) compare each genotype to its own mock, so they miss a defect that also lowers the baseline. Residual MX1 induction in MUT may come from IFN-lambda (IFNL1 induced, IFNLR1 at ~7 CPM): hypothesis, not tested.",
   "lesson_for_future_expectations": "For a genotype negative control, declare a readout on absolute expression in infected cells (or a genotype x infection interaction), not only within-genotype fold changes."
  }
 }

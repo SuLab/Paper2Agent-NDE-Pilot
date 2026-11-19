@@ -1,0 +1,99 @@
+/home/asu/Science/paper2agent-runs/exemplars/servers/celltypist-mcp/.venv/lib/python3.12/site-packages/celltypist/classifier.py:11: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('scanpy')` instead
+  from scanpy import __version__ as scv
+[10/29/26 21:28:25] INFO     Starting MCP server 'celltypist'   transport.py:242
+                             with transport 'stdio'                             
+tools: ['celltypist_annotate_cells', 'celltypist_compare_with_reference', 'celltypist_inspect_model', 'celltypist_list_models', 'celltypist_train_model']
+🔬 Input data has 29989 cells and 14881 genes
+🔗 Matching reference genes in the model
+🧬 4943 features used for prediction
+⚖️ Scaling input data
+🖋️ Predicting labels
+✅ Prediction done!
+👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+[10/29/26 21:29:54] Error calling tool 'celltypist_annotate_cells'              
+                    ╭─────────── Traceback (most recent call last) ────────────╮
+                    │ /home/asu/Science/paper2agent-runs/exemplars/servers/cel │
+                    │ ltypist-mcp/.venv/lib/python3.12/site-packages/fastmcp/s │
+                    │ erver/server.py:1492 in call_tool                        │
+                    │                                                          │
+                    │ /home/asu/Science/paper2agent-runs/exemplars/servers/cel │
+                    │ ltypist-mcp/.venv/lib/python3.12/site-packages/fastmcp/t │
+                    │ ools/base.py:440 in _run                                 │
+                    │                                                          │
+                    │                 ... 15 frames hidden ...                 │
+                    │                                                          │
+                    │ /home/asu/Science/paper2agent-runs/exemplars/servers/cel │
+                    │ ltypist-mcp/.venv/lib/python3.12/site-packages/scanpy/ne │
+                    │ ighbors/_common.py:83 in                                 │
+                    │ _get_indices_distances_from_sparse_matrix                │
+                    │                                                          │
+                    │    80 │   1. the first column corresponds to the cell it │
+                    │    81 │   2. the number of neighbors (`.shape[1]`) is re │
+                    │    82 │   """                                            │
+                    │ ❱  83 │   if (shortcut := _ind_dist_shortcut(d)) is not  │
+                    │    84 │   │   indices, distances = shortcut              │
+                    │    85 │   else:                                          │
+                    │    86 │   │   indices, distances = _ind_dist_slow(d, n_n │
+                    │                                                          │
+                    │ /home/asu/Science/paper2agent-runs/exemplars/servers/cel │
+                    │ ltypist-mcp/.venv/lib/python3.12/site-packages/scanpy/ne │
+                    │ ighbors/_common.py:131 in _ind_dist_shortcut             │
+                    │                                                          │
+                    │   128 ) -> tuple[NDArray[np.int32 | np.int64], NDArray[n │
+                    │   129 │   """Shortcut for scipy or RAPIDS style distance │
+                    │   130 │   # Check if each row has the correct number of  │
+                    │ ❱ 131 │   nnzs = d.getnnz(axis=1)                        │
+                    │   132 │   if not is_constant(nnzs):                      │
+                    │   133 │   │   msg = (                                    │
+                    │   134 │   │   │   "Sparse matrix has no constant number  │
+                    ╰──────────────────────────────────────────────────────────╯
+                    AttributeError: 'csr_array' object has no attribute 'getnnz'
+[10/29/26 21:29:55] Error calling tool 'celltypist_annotate_cells'              
+Traceback (most recent call last):
+  File "/home/asu/Science/paper2agent-runs/exemplars/scripts/mcp_call.py", line 51, in <module>
+    asyncio.run(main())
+  File "/home/asu/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/home/asu/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asu/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/asu/Science/paper2agent-runs/exemplars/scripts/mcp_call.py", line 43, in main
+    res = await client.call_tool(step["tool"], args)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asu/Science/paper2agent-runs/exemplars/servers/celltypist-mcp/.venv/lib/python3.12/site-packages/fastmcp/client/mixins/tools.py", line 336, in call_tool
+    return await self._parse_call_tool_result(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asu/Science/paper2agent-runs/exemplars/servers/celltypist-mcp/.venv/lib/python3.12/site-packages/fastmcp/client/mixins/tools.py", line 272, in _parse_call_tool_result
+    return await _parse_call_tool_result(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asu/Science/paper2agent-runs/exemplars/servers/celltypist-mcp/.venv/lib/python3.12/site-packages/fastmcp/client/mixins/tools.py", line 373, in _parse_call_tool_result
+    raise ToolError(msg)
+fastmcp.exceptions.ToolError: Error calling tool 'celltypist_annotate_cells': 'csr_array' object has no attribute 'getnnz'
+Command exited with non-zero status 1
+	Command being timed: "/home/asu/Science/paper2agent-runs/exemplars/servers/celltypist-mcp/.venv/bin/python /home/asu/Science/paper2agent-runs/exemplars/scripts/mcp_call.py /home/asu/Science/paper2agent-runs/exemplars/servers/celltypist-mcp/src/celltypist_mcp.py /home/asu/Science/paper2agent-runs/exemplars/servers/celltypist-mcp/.venv/bin/python /home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/plan.json /home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/results.json"
+	User time (seconds): 576.18
+	System time (seconds): 19.66
+	Percent of CPU this job got: 605%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:38.35
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4755080
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 439890
+	Voluntary context switches: 499
+	Involuntary context switches: 19541
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1

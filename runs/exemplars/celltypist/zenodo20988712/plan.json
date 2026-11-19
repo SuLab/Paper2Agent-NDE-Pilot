@@ -1,0 +1,44 @@
+[
+ {
+  "name": "annotate_high",
+  "tool": "celltypist_annotate_cells",
+  "arguments": {
+   "adata_path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/covid_pbmc_log1p_cp10k_graph.h5ad",
+   "model": "Immune_All_High.pkl",
+   "majority_voting": true,
+   "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs"
+  }
+ },
+ {
+  "name": "compare_high",
+  "tool": "celltypist_compare_with_reference",
+  "arguments": {
+   "annotation_dir": "$annotate_high.output_dir",
+   "reference_key": "large",
+   "use_as_prediction": "majority_voting",
+   "plot_group_probabilities": false,
+   "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs"
+  }
+ },
+ {
+  "name": "annotate_low",
+  "tool": "celltypist_annotate_cells",
+  "arguments": {
+   "adata_path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/covid_pbmc_log1p_cp10k_graph.h5ad",
+   "model": "Immune_All_Low.pkl",
+   "majority_voting": true,
+   "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs"
+  }
+ },
+ {
+  "name": "compare_low",
+  "tool": "celltypist_compare_with_reference",
+  "arguments": {
+   "annotation_dir": "$annotate_low.output_dir",
+   "reference_key": "large",
+   "use_as_prediction": "majority_voting",
+   "plot_group_probabilities": false,
+   "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs"
+  }
+ }
+]

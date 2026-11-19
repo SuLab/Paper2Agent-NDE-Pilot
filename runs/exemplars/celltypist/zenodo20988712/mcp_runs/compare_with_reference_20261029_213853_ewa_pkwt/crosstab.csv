@@ -1,0 +1,6 @@
+large,Age-associated B cells,CD16+ NK cells,Classical monocytes,DC1,DC2,ETP,HSC/MPP,ILC3,Late erythroid,MAIT cells,Megakaryocytes/platelets,Memory B cells,Naive B cells,Non-classical monocytes,Plasma cells,Plasmablasts,Regulatory T cells,Tcm/Naive cytotoxic T cells,Tcm/Naive helper T cells,Tem/Effector helper T cells,Tem/Temra cytotoxic T cells,Tem/Trm cytotoxic T cells,pDC
+B,211,111,82,1,4,33,26,0,0,0,1,807,837,58,942,405,0,0,44,0,9,1,214
+Megakaryocyte,0,5,13,0,2,0,18,0,22,0,968,0,0,0,18,1,0,0,86,0,3,2,0
+Mono,0,0,4186,68,1365,1,24,0,1,0,2,0,0,1276,3,3,0,0,0,0,12,0,15
+Neutrophil,0,3,409,0,17,0,0,0,1,0,0,0,0,22,49,0,0,0,0,0,1,0,0
+T,0,4568,76,7,2,21,194,45,27,108,0,0,2,4,13,94,398,71,6152,486,4710,626,3

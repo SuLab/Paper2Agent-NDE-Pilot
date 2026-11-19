@@ -1,0 +1,52 @@
+/home/asu/Science/paper2agent-runs/exemplars/servers/celltypist-mcp/.venv/lib/python3.12/site-packages/celltypist/classifier.py:11: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('scanpy')` instead
+  from scanpy import __version__ as scv
+[10/29/26 21:37:22] INFO     Starting MCP server 'celltypist'   transport.py:242
+                             with transport 'stdio'                             
+tools: ['celltypist_annotate_cells', 'celltypist_compare_with_reference', 'celltypist_inspect_model', 'celltypist_list_models', 'celltypist_train_model']
+🔬 Input data has 9631 cells and 29095 genes
+🔗 Matching reference genes in the model
+🧬 5922 features used for prediction
+⚖️ Scaling input data
+🖋️ Predicting labels
+✅ Prediction done!
+👀 Detected a neighborhood graph in the input object, will run over-clustering on the basis of it
+⛓️ Over-clustering input data with resolution set to 10
+🗳️ Majority voting the predictions
+✅ Majority voting done!
+annotate_high: celltypist_annotate_cells ok in 15.1s
+compare_high: celltypist_compare_with_reference ok in 1.1s
+🔬 Input data has 9631 cells and 29095 genes
+🔗 Matching reference genes in the model
+🧬 5922 features used for prediction
+⚖️ Scaling input data
+🖋️ Predicting labels
+✅ Prediction done!
+👀 Detected a neighborhood graph in the input object, will run over-clustering on the basis of it
+⛓️ Over-clustering input data with resolution set to 10
+🗳️ Majority voting the predictions
+✅ Majority voting done!
+annotate_low: celltypist_annotate_cells ok in 12.4s
+compare_low: celltypist_compare_with_reference ok in 1.3s
+	Command being timed: "/home/asu/Science/paper2agent-runs/exemplars/servers/celltypist-mcp/.venv/bin/python /home/asu/Science/paper2agent-runs/exemplars/scripts/mcp_call.py /home/asu/Science/paper2agent-runs/exemplars/servers/celltypist-mcp/src/celltypist_mcp.py /home/asu/Science/paper2agent-runs/exemplars/servers/celltypist-mcp/.venv/bin/python /home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo19581815/plan.json /home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo19581815/results.json"
+	User time (seconds): 50.71
+	System time (seconds): 5.36
+	Percent of CPU this job got: 122%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:45.75
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1455584
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 136143
+	Voluntary context switches: 361
+	Involuntary context switches: 979
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

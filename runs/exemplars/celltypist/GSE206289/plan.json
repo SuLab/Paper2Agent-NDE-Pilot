@@ -1,0 +1,86 @@
+[
+ {
+  "name": "annotate_high_chunk0",
+  "tool": "celltypist_annotate_cells",
+  "arguments": {
+   "adata_path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/infant_pbmc_log1p_cp10k_chunk0_graph.h5ad",
+   "model": "Immune_All_High.pkl",
+   "majority_voting": true,
+   "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs"
+  }
+ },
+ {
+  "name": "compare_high_chunk0",
+  "tool": "celltypist_compare_with_reference",
+  "arguments": {
+   "annotation_dir": "$annotate_high_chunk0.output_dir",
+   "reference_key": "SCs",
+   "use_as_prediction": "majority_voting",
+   "plot_group_probabilities": false,
+   "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs"
+  }
+ },
+ {
+  "name": "annotate_high_chunk1",
+  "tool": "celltypist_annotate_cells",
+  "arguments": {
+   "adata_path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/infant_pbmc_log1p_cp10k_chunk1_graph.h5ad",
+   "model": "Immune_All_High.pkl",
+   "majority_voting": true,
+   "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs"
+  }
+ },
+ {
+  "name": "compare_high_chunk1",
+  "tool": "celltypist_compare_with_reference",
+  "arguments": {
+   "annotation_dir": "$annotate_high_chunk1.output_dir",
+   "reference_key": "SCs",
+   "use_as_prediction": "majority_voting",
+   "plot_group_probabilities": false,
+   "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs"
+  }
+ },
+ {
+  "name": "annotate_high_chunk2",
+  "tool": "celltypist_annotate_cells",
+  "arguments": {
+   "adata_path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/infant_pbmc_log1p_cp10k_chunk2_graph.h5ad",
+   "model": "Immune_All_High.pkl",
+   "majority_voting": true,
+   "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs"
+  }
+ },
+ {
+  "name": "compare_high_chunk2",
+  "tool": "celltypist_compare_with_reference",
+  "arguments": {
+   "annotation_dir": "$annotate_high_chunk2.output_dir",
+   "reference_key": "SCs",
+   "use_as_prediction": "majority_voting",
+   "plot_group_probabilities": false,
+   "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs"
+  }
+ },
+ {
+  "name": "annotate_high_chunk3",
+  "tool": "celltypist_annotate_cells",
+  "arguments": {
+   "adata_path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/infant_pbmc_log1p_cp10k_chunk3_graph.h5ad",
+   "model": "Immune_All_High.pkl",
+   "majority_voting": true,
+   "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs"
+  }
+ },
+ {
+  "name": "compare_high_chunk3",
+  "tool": "celltypist_compare_with_reference",
+  "arguments": {
+   "annotation_dir": "$annotate_high_chunk3.output_dir",
+   "reference_key": "SCs",
+   "use_as_prediction": "majority_voting",
+   "plot_group_probabilities": false,
+   "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs"
+  }
+ }
+]

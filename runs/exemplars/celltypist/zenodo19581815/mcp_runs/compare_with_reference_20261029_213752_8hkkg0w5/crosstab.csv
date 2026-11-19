@@ -1,0 +1,20 @@
+cell_type,CD16+ NK cells,CD16- NK cells,Classical monocytes,DC2,HSC/MPP,MAIT cells,Memory B cells,Naive B cells,Non-classical monocytes,Plasma cells,Regulatory T cells,Tcm/Naive cytotoxic T cells,Tcm/Naive helper T cells,Tem/Effector helper T cells,Tem/Temra cytotoxic T cells,Tem/Trm cytotoxic T cells,pDC
+CD4 Naive,0,0,0,0,0,0,0,0,0,0,8,42,1331,1,0,0,0
+CD4 TCM,0,0,0,0,0,0,0,0,0,0,15,3,970,115,0,10,0
+CD4 TEM,0,0,0,0,0,1,0,0,0,0,1,0,66,218,0,0,0
+CD8 Naive,0,0,0,0,0,0,0,0,0,0,0,1200,152,0,0,2,0
+CD8 TEM_1,0,0,0,0,0,0,0,0,0,0,0,15,55,1,25,226,0
+CD8 TEM_2,0,0,0,0,0,0,0,0,0,0,1,0,0,0,302,12,0
+CD14 Mono,0,0,2525,0,0,0,0,0,29,0,0,0,0,0,0,0,0
+CD16 Mono,0,0,15,0,0,0,0,0,427,0,0,0,0,0,0,0,0
+HSPC,0,0,0,0,17,0,0,0,0,0,0,0,0,0,0,0,0
+Intermediate B,0,0,0,0,0,0,299,1,0,0,0,0,0,0,0,0,0
+MAIT,0,0,0,0,0,109,0,0,0,0,0,0,4,2,13,2,0
+Memory B,0,0,0,0,0,0,7,291,0,0,0,0,0,0,0,0,0
+NK,347,21,0,0,0,0,0,0,0,0,7,0,1,2,25,0,0
+Naive B,0,0,0,0,0,0,124,1,0,0,0,0,0,0,0,0,0
+Plasma,0,0,0,0,0,0,0,0,0,12,0,0,0,0,0,0,0
+Treg,0,0,0,0,0,0,0,0,0,0,138,0,16,3,0,0,0
+cDC,0,0,24,156,0,0,0,0,0,0,0,0,0,0,0,0,0
+gdT,4,0,0,0,0,0,0,0,0,0,0,0,1,0,137,1,0
+pDC,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,98

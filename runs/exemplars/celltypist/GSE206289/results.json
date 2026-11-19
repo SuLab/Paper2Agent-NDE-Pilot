@@ -1,0 +1,1017 @@
+{
+  "server": "/home/asu/Science/paper2agent-runs/exemplars/servers/celltypist-mcp/src/celltypist_mcp.py",
+  "python": "/home/asu/Science/paper2agent-runs/exemplars/servers/celltypist-mcp/.venv/bin/python",
+  "tools": [
+    "celltypist_annotate_cells",
+    "celltypist_compare_with_reference",
+    "celltypist_inspect_model",
+    "celltypist_list_models",
+    "celltypist_train_model"
+  ],
+  "calls": [
+    {
+      "name": "annotate_high_chunk0",
+      "tool": "celltypist_annotate_cells",
+      "arguments": {
+        "adata_path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/infant_pbmc_log1p_cp10k_chunk0_graph.h5ad",
+        "model": "Immune_All_High.pkl",
+        "majority_voting": true,
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs"
+      },
+      "seconds": 33.3,
+      "result": {
+        "message": "Annotated 50725 cells with Immune_All_High.pkl (best match)",
+        "reference": "https://github.com/Teichlab/celltypist/blob/fe357564a6625d3b1732a022fd39f18e55696e80/docs/notebook/celltypist_tutorial.ipynb",
+        "artifacts": [
+          {
+            "description": "per-cell predicted labels (and over_clustering, majority_voting when run)",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/celltypist_annotate_cells_20261029-213747_nb2e90p0/predicted_labels.csv"
+          },
+          {
+            "description": "cell-by-cell-type decision scores",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/celltypist_annotate_cells_20261029-213747_nb2e90p0/decision_matrix.csv"
+          },
+          {
+            "description": "cell-by-cell-type probabilities",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/celltypist_annotate_cells_20261029-213747_nb2e90p0/probability_matrix.csv"
+          },
+          {
+            "description": "input AnnData with predicted labels and conf_score in obs",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/celltypist_annotate_cells_20261029-213747_nb2e90p0/annotated.h5ad"
+          }
+        ],
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/celltypist_annotate_cells_20261029-213747_nb2e90p0",
+        "n_cells": 50725,
+        "n_model_cell_types": 32,
+        "model": "Immune_All_High.pkl",
+        "model_file": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/celltypist_home/data/models/Immune_All_High.pkl",
+        "mode": "best match",
+        "majority_voting_requested": true,
+        "majority_voting_performed": true,
+        "label_frequencies": {
+          "predicted_labels": [
+            {
+              "celltype": "T cells",
+              "counts": 34080
+            },
+            {
+              "celltype": "B cells",
+              "counts": 6459
+            },
+            {
+              "celltype": "Monocytes",
+              "counts": 5750
+            },
+            {
+              "celltype": "ILC",
+              "counts": 3727
+            },
+            {
+              "celltype": "Plasma cells",
+              "counts": 260
+            },
+            {
+              "celltype": "DC",
+              "counts": 92
+            },
+            {
+              "celltype": "pDC",
+              "counts": 91
+            },
+            {
+              "celltype": "HSC/MPP",
+              "counts": 85
+            },
+            {
+              "celltype": "Megakaryocytes/platelets",
+              "counts": 81
+            },
+            {
+              "celltype": "Cycling cells",
+              "counts": 41
+            },
+            {
+              "celltype": "Macrophages",
+              "counts": 20
+            },
+            {
+              "celltype": "Erythroid",
+              "counts": 19
+            },
+            {
+              "celltype": "B-cell lineage",
+              "counts": 7
+            },
+            {
+              "celltype": "Myelocytes",
+              "counts": 3
+            },
+            {
+              "celltype": "Double-positive thymocytes",
+              "counts": 3
+            },
+            {
+              "celltype": "ETP",
+              "counts": 2
+            },
+            {
+              "celltype": "Monocyte precursor",
+              "counts": 2
+            },
+            {
+              "celltype": "Double-negative thymocytes",
+              "counts": 1
+            },
+            {
+              "celltype": "Mast cells",
+              "counts": 1
+            },
+            {
+              "celltype": "Megakaryocyte precursor",
+              "counts": 1
+            }
+          ],
+          "majority_voting": [
+            {
+              "celltype": "T cells",
+              "counts": 34275
+            },
+            {
+              "celltype": "B cells",
+              "counts": 6521
+            },
+            {
+              "celltype": "Monocytes",
+              "counts": 5760
+            },
+            {
+              "celltype": "ILC",
+              "counts": 3497
+            },
+            {
+              "celltype": "Plasma cells",
+              "counts": 311
+            },
+            {
+              "celltype": "Megakaryocytes/platelets",
+              "counts": 97
+            },
+            {
+              "celltype": "pDC",
+              "counts": 89
+            },
+            {
+              "celltype": "DC",
+              "counts": 83
+            },
+            {
+              "celltype": "HSC/MPP",
+              "counts": 73
+            },
+            {
+              "celltype": "Erythroid",
+              "counts": 19
+            }
+          ]
+        },
+        "over_clustering_source": "celltypist Leiden over-clustering",
+        "n_over_clusters": 319,
+        "min_prop": 0.0
+      }
+    },
+    {
+      "name": "compare_high_chunk0",
+      "tool": "celltypist_compare_with_reference",
+      "arguments": {
+        "annotation_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/celltypist_annotate_cells_20261029-213747_nb2e90p0",
+        "reference_key": "SCs",
+        "use_as_prediction": "majority_voting",
+        "plot_group_probabilities": false,
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs"
+      },
+      "seconds": 3.7,
+      "result": {
+        "message": "Compared majority_voting with obs['SCs'] for 50725 cells: 40 reference groups x 10 predicted labels.",
+        "reference": "https://github.com/Teichlab/celltypist/blob/fe357564a6625d3b1732a022fd39f18e55696e80/docs/notebook/celltypist_tutorial_ml.ipynb",
+        "artifacts": [
+          {
+            "description": "CellTypist label-transfer dot plot (majority_voting rows vs SCs columns)",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/compare_with_reference_20261029_213757_k1t8z2o1/dotplot.png"
+          },
+          {
+            "description": "Dot sizes: fraction of each reference group assigned to each predicted label",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/compare_with_reference_20261029_213757_k1t8z2o1/dotplot_fraction.csv"
+          },
+          {
+            "description": "Dot colours: mean probability of the predicted label within each reference group",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/compare_with_reference_20261029_213757_k1t8z2o1/dotplot_mean_probability.csv"
+          },
+          {
+            "description": "Cell counts: SCs (rows) x majority_voting (columns)",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/compare_with_reference_20261029_213757_k1t8z2o1/crosstab.csv"
+          }
+        ],
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/compare_with_reference_20261029_213757_k1t8z2o1",
+        "n_cells": 50725,
+        "reference_key": "SCs",
+        "use_as_prediction": "majority_voting",
+        "n_reference_groups": 40,
+        "n_predicted_labels": 10,
+        "n_cells_missing_reference": 0,
+        "reference_group_sizes": {
+          "B_cells_SC0": 1936,
+          "B_cells_SC1": 1974,
+          "B_cells_SC2": 2131,
+          "B_cells_SC3": 257,
+          "B_cells_SC4": 151,
+          "CD4_SC0": 7590,
+          "CD4_SC1": 9336,
+          "CD4_SC2": 5486,
+          "CD4_SC3": 3957,
+          "CD8_GzK": 541,
+          "CD8_ISGhi": 1501,
+          "CD8_NAIVE": 4582,
+          "CD8_Prolif": 751,
+          "CD8_TEMRA": 1116,
+          "CD14_mono_SC0": 652,
+          "CD14_mono_SC1": 1828,
+          "CD14_mono_SC2": 411,
+          "CD14_mono_SC3": 1567,
+          "CD16_mono_SC0": 745,
+          "CD16_mono_SC1": 397,
+          "CD16_mono_SC2": 154,
+          "Eryth": 21,
+          "HSCs": 59,
+          "Mgk": 94,
+          "NK_SC0": 853,
+          "NK_SC1": 739,
+          "NK_SC2": 970,
+          "NK_SC3": 475,
+          "PCs_SC0": 123,
+          "PCs_SC1": 118,
+          "PCs_SC2": 20,
+          "cDC_SC0": 24,
+          "cDC_SC1": 27,
+          "cDC_SC2": 12,
+          "cDC_SC3": 2,
+          "cDC_SC4": 16,
+          "cDC_SC5": 6,
+          "cDC_SC6": 10,
+          "pDC_SC0": 26,
+          "pDC_SC1": 67
+        }
+      }
+    },
+    {
+      "name": "annotate_high_chunk1",
+      "tool": "celltypist_annotate_cells",
+      "arguments": {
+        "adata_path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/infant_pbmc_log1p_cp10k_chunk1_graph.h5ad",
+        "model": "Immune_All_High.pkl",
+        "majority_voting": true,
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs"
+      },
+      "seconds": 34.5,
+      "result": {
+        "message": "Annotated 50995 cells with Immune_All_High.pkl (best match)",
+        "reference": "https://github.com/Teichlab/celltypist/blob/fe357564a6625d3b1732a022fd39f18e55696e80/docs/notebook/celltypist_tutorial.ipynb",
+        "artifacts": [
+          {
+            "description": "per-cell predicted labels (and over_clustering, majority_voting when run)",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/celltypist_annotate_cells_20261029-213816_3pdayvor/predicted_labels.csv"
+          },
+          {
+            "description": "cell-by-cell-type decision scores",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/celltypist_annotate_cells_20261029-213816_3pdayvor/decision_matrix.csv"
+          },
+          {
+            "description": "cell-by-cell-type probabilities",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/celltypist_annotate_cells_20261029-213816_3pdayvor/probability_matrix.csv"
+          },
+          {
+            "description": "input AnnData with predicted labels and conf_score in obs",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/celltypist_annotate_cells_20261029-213816_3pdayvor/annotated.h5ad"
+          }
+        ],
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/celltypist_annotate_cells_20261029-213816_3pdayvor",
+        "n_cells": 50995,
+        "n_model_cell_types": 32,
+        "model": "Immune_All_High.pkl",
+        "model_file": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/celltypist_home/data/models/Immune_All_High.pkl",
+        "mode": "best match",
+        "majority_voting_requested": true,
+        "majority_voting_performed": true,
+        "label_frequencies": {
+          "predicted_labels": [
+            {
+              "celltype": "T cells",
+              "counts": 31596
+            },
+            {
+              "celltype": "B cells",
+              "counts": 8693
+            },
+            {
+              "celltype": "Monocytes",
+              "counts": 5749
+            },
+            {
+              "celltype": "ILC",
+              "counts": 4391
+            },
+            {
+              "celltype": "Plasma cells",
+              "counts": 142
+            },
+            {
+              "celltype": "DC",
+              "counts": 120
+            },
+            {
+              "celltype": "Megakaryocytes/platelets",
+              "counts": 101
+            },
+            {
+              "celltype": "pDC",
+              "counts": 83
+            },
+            {
+              "celltype": "HSC/MPP",
+              "counts": 40
+            },
+            {
+              "celltype": "Cycling cells",
+              "counts": 35
+            },
+            {
+              "celltype": "Myelocytes",
+              "counts": 10
+            },
+            {
+              "celltype": "Macrophages",
+              "counts": 10
+            },
+            {
+              "celltype": "Mono-mac",
+              "counts": 6
+            },
+            {
+              "celltype": "B-cell lineage",
+              "counts": 5
+            },
+            {
+              "celltype": "Erythroid",
+              "counts": 4
+            },
+            {
+              "celltype": "Megakaryocyte precursor",
+              "counts": 4
+            },
+            {
+              "celltype": "Mast cells",
+              "counts": 2
+            },
+            {
+              "celltype": "Double-negative thymocytes",
+              "counts": 2
+            },
+            {
+              "celltype": "Double-positive thymocytes",
+              "counts": 1
+            },
+            {
+              "celltype": "Fibroblasts",
+              "counts": 1
+            }
+          ],
+          "majority_voting": [
+            {
+              "celltype": "T cells",
+              "counts": 31880
+            },
+            {
+              "celltype": "B cells",
+              "counts": 8653
+            },
+            {
+              "celltype": "Monocytes",
+              "counts": 5919
+            },
+            {
+              "celltype": "ILC",
+              "counts": 4032
+            },
+            {
+              "celltype": "Plasma cells",
+              "counts": 142
+            },
+            {
+              "celltype": "DC",
+              "counts": 141
+            },
+            {
+              "celltype": "Megakaryocytes/platelets",
+              "counts": 112
+            },
+            {
+              "celltype": "pDC",
+              "counts": 83
+            },
+            {
+              "celltype": "HSC/MPP",
+              "counts": 33
+            }
+          ]
+        },
+        "over_clustering_source": "celltypist Leiden over-clustering",
+        "n_over_clusters": 321,
+        "min_prop": 0.0
+      }
+    },
+    {
+      "name": "compare_high_chunk1",
+      "tool": "celltypist_compare_with_reference",
+      "arguments": {
+        "annotation_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/celltypist_annotate_cells_20261029-213816_3pdayvor",
+        "reference_key": "SCs",
+        "use_as_prediction": "majority_voting",
+        "plot_group_probabilities": false,
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs"
+      },
+      "seconds": 3.8,
+      "result": {
+        "message": "Compared majority_voting with obs['SCs'] for 50995 cells: 40 reference groups x 9 predicted labels.",
+        "reference": "https://github.com/Teichlab/celltypist/blob/fe357564a6625d3b1732a022fd39f18e55696e80/docs/notebook/celltypist_tutorial_ml.ipynb",
+        "artifacts": [
+          {
+            "description": "CellTypist label-transfer dot plot (majority_voting rows vs SCs columns)",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/compare_with_reference_20261029_213836_nzqrofd8/dotplot.png"
+          },
+          {
+            "description": "Dot sizes: fraction of each reference group assigned to each predicted label",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/compare_with_reference_20261029_213836_nzqrofd8/dotplot_fraction.csv"
+          },
+          {
+            "description": "Dot colours: mean probability of the predicted label within each reference group",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/compare_with_reference_20261029_213836_nzqrofd8/dotplot_mean_probability.csv"
+          },
+          {
+            "description": "Cell counts: SCs (rows) x majority_voting (columns)",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/compare_with_reference_20261029_213836_nzqrofd8/crosstab.csv"
+          }
+        ],
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/compare_with_reference_20261029_213836_nzqrofd8",
+        "n_cells": 50995,
+        "reference_key": "SCs",
+        "use_as_prediction": "majority_voting",
+        "n_reference_groups": 40,
+        "n_predicted_labels": 9,
+        "n_cells_missing_reference": 0,
+        "reference_group_sizes": {
+          "B_cells_SC0": 4546,
+          "B_cells_SC1": 1501,
+          "B_cells_SC2": 1084,
+          "B_cells_SC3": 1121,
+          "B_cells_SC4": 414,
+          "CD4_SC0": 10850,
+          "CD4_SC1": 2709,
+          "CD4_SC2": 4575,
+          "CD4_SC3": 4098,
+          "CD8_GzK": 777,
+          "CD8_ISGhi": 720,
+          "CD8_NAIVE": 6892,
+          "CD8_Prolif": 382,
+          "CD8_TEMRA": 1081,
+          "CD14_mono_SC0": 1700,
+          "CD14_mono_SC1": 1253,
+          "CD14_mono_SC2": 1563,
+          "CD14_mono_SC3": 46,
+          "CD16_mono_SC0": 535,
+          "CD16_mono_SC1": 586,
+          "CD16_mono_SC2": 168,
+          "Eryth": 5,
+          "HSCs": 39,
+          "Mgk": 120,
+          "NK_SC0": 1587,
+          "NK_SC1": 803,
+          "NK_SC2": 660,
+          "NK_SC3": 825,
+          "PCs_SC0": 101,
+          "PCs_SC1": 27,
+          "PCs_SC2": 22,
+          "cDC_SC0": 25,
+          "cDC_SC1": 28,
+          "cDC_SC2": 41,
+          "cDC_SC3": 7,
+          "cDC_SC4": 10,
+          "cDC_SC5": 10,
+          "cDC_SC6": 1,
+          "pDC_SC0": 43,
+          "pDC_SC1": 40
+        }
+      }
+    },
+    {
+      "name": "annotate_high_chunk2",
+      "tool": "celltypist_annotate_cells",
+      "arguments": {
+        "adata_path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/infant_pbmc_log1p_cp10k_chunk2_graph.h5ad",
+        "model": "Immune_All_High.pkl",
+        "majority_voting": true,
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs"
+      },
+      "seconds": 25.5,
+      "result": {
+        "message": "Annotated 50644 cells with Immune_All_High.pkl (best match)",
+        "reference": "https://github.com/Teichlab/celltypist/blob/fe357564a6625d3b1732a022fd39f18e55696e80/docs/notebook/celltypist_tutorial.ipynb",
+        "artifacts": [
+          {
+            "description": "per-cell predicted labels (and over_clustering, majority_voting when run)",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/celltypist_annotate_cells_20261029-213855_4umjetm8/predicted_labels.csv"
+          },
+          {
+            "description": "cell-by-cell-type decision scores",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/celltypist_annotate_cells_20261029-213855_4umjetm8/decision_matrix.csv"
+          },
+          {
+            "description": "cell-by-cell-type probabilities",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/celltypist_annotate_cells_20261029-213855_4umjetm8/probability_matrix.csv"
+          },
+          {
+            "description": "input AnnData with predicted labels and conf_score in obs",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/celltypist_annotate_cells_20261029-213855_4umjetm8/annotated.h5ad"
+          }
+        ],
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/celltypist_annotate_cells_20261029-213855_4umjetm8",
+        "n_cells": 50644,
+        "n_model_cell_types": 32,
+        "model": "Immune_All_High.pkl",
+        "model_file": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/celltypist_home/data/models/Immune_All_High.pkl",
+        "mode": "best match",
+        "majority_voting_requested": true,
+        "majority_voting_performed": true,
+        "label_frequencies": {
+          "predicted_labels": [
+            {
+              "celltype": "T cells",
+              "counts": 32950
+            },
+            {
+              "celltype": "B cells",
+              "counts": 7735
+            },
+            {
+              "celltype": "Monocytes",
+              "counts": 5801
+            },
+            {
+              "celltype": "ILC",
+              "counts": 3603
+            },
+            {
+              "celltype": "pDC",
+              "counts": 121
+            },
+            {
+              "celltype": "DC",
+              "counts": 113
+            },
+            {
+              "celltype": "Plasma cells",
+              "counts": 100
+            },
+            {
+              "celltype": "HSC/MPP",
+              "counts": 81
+            },
+            {
+              "celltype": "Megakaryocytes/platelets",
+              "counts": 77
+            },
+            {
+              "celltype": "Cycling cells",
+              "counts": 27
+            },
+            {
+              "celltype": "Erythroid",
+              "counts": 17
+            },
+            {
+              "celltype": "B-cell lineage",
+              "counts": 6
+            },
+            {
+              "celltype": "Macrophages",
+              "counts": 3
+            },
+            {
+              "celltype": "Mast cells",
+              "counts": 3
+            },
+            {
+              "celltype": "ETP",
+              "counts": 2
+            },
+            {
+              "celltype": "Megakaryocyte precursor",
+              "counts": 2
+            },
+            {
+              "celltype": "Endothelial cells",
+              "counts": 1
+            },
+            {
+              "celltype": "Double-positive thymocytes",
+              "counts": 1
+            },
+            {
+              "celltype": "Early MK",
+              "counts": 1
+            }
+          ],
+          "majority_voting": [
+            {
+              "celltype": "T cells",
+              "counts": 33278
+            },
+            {
+              "celltype": "B cells",
+              "counts": 7689
+            },
+            {
+              "celltype": "Monocytes",
+              "counts": 5748
+            },
+            {
+              "celltype": "ILC",
+              "counts": 3360
+            },
+            {
+              "celltype": "DC",
+              "counts": 163
+            },
+            {
+              "celltype": "pDC",
+              "counts": 121
+            },
+            {
+              "celltype": "Plasma cells",
+              "counts": 96
+            },
+            {
+              "celltype": "Megakaryocytes/platelets",
+              "counts": 91
+            },
+            {
+              "celltype": "HSC/MPP",
+              "counts": 82
+            },
+            {
+              "celltype": "Erythroid",
+              "counts": 16
+            }
+          ]
+        },
+        "over_clustering_source": "celltypist Leiden over-clustering",
+        "n_over_clusters": 309,
+        "min_prop": 0.0
+      }
+    },
+    {
+      "name": "compare_high_chunk2",
+      "tool": "celltypist_compare_with_reference",
+      "arguments": {
+        "annotation_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/celltypist_annotate_cells_20261029-213855_4umjetm8",
+        "reference_key": "SCs",
+        "use_as_prediction": "majority_voting",
+        "plot_group_probabilities": false,
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs"
+      },
+      "seconds": 2.3,
+      "result": {
+        "message": "Compared majority_voting with obs['SCs'] for 50644 cells: 40 reference groups x 10 predicted labels.",
+        "reference": "https://github.com/Teichlab/celltypist/blob/fe357564a6625d3b1732a022fd39f18e55696e80/docs/notebook/celltypist_tutorial_ml.ipynb",
+        "artifacts": [
+          {
+            "description": "CellTypist label-transfer dot plot (majority_voting rows vs SCs columns)",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/compare_with_reference_20261029_213905_78zh0m5b/dotplot.png"
+          },
+          {
+            "description": "Dot sizes: fraction of each reference group assigned to each predicted label",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/compare_with_reference_20261029_213905_78zh0m5b/dotplot_fraction.csv"
+          },
+          {
+            "description": "Dot colours: mean probability of the predicted label within each reference group",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/compare_with_reference_20261029_213905_78zh0m5b/dotplot_mean_probability.csv"
+          },
+          {
+            "description": "Cell counts: SCs (rows) x majority_voting (columns)",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/compare_with_reference_20261029_213905_78zh0m5b/crosstab.csv"
+          }
+        ],
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/compare_with_reference_20261029_213905_78zh0m5b",
+        "n_cells": 50644,
+        "reference_key": "SCs",
+        "use_as_prediction": "majority_voting",
+        "n_reference_groups": 40,
+        "n_predicted_labels": 10,
+        "n_cells_missing_reference": 0,
+        "reference_group_sizes": {
+          "B_cells_SC0": 3431,
+          "B_cells_SC1": 798,
+          "B_cells_SC2": 1321,
+          "B_cells_SC3": 1756,
+          "B_cells_SC4": 438,
+          "CD4_SC0": 14067,
+          "CD4_SC1": 5633,
+          "CD4_SC2": 3357,
+          "CD4_SC3": 3463,
+          "CD8_GzK": 440,
+          "CD8_ISGhi": 900,
+          "CD8_NAIVE": 4620,
+          "CD8_Prolif": 405,
+          "CD8_TEMRA": 517,
+          "CD14_mono_SC0": 1735,
+          "CD14_mono_SC1": 686,
+          "CD14_mono_SC2": 2024,
+          "CD14_mono_SC3": 176,
+          "CD16_mono_SC0": 432,
+          "CD16_mono_SC1": 681,
+          "CD16_mono_SC2": 63,
+          "Eryth": 16,
+          "HSCs": 87,
+          "Mgk": 86,
+          "NK_SC0": 1078,
+          "NK_SC1": 869,
+          "NK_SC2": 652,
+          "NK_SC3": 574,
+          "PCs_SC0": 61,
+          "PCs_SC1": 18,
+          "PCs_SC2": 18,
+          "cDC_SC0": 37,
+          "cDC_SC1": 25,
+          "cDC_SC2": 15,
+          "cDC_SC3": 22,
+          "cDC_SC4": 2,
+          "cDC_SC5": 14,
+          "cDC_SC6": 7,
+          "pDC_SC0": 84,
+          "pDC_SC1": 36
+        }
+      }
+    },
+    {
+      "name": "annotate_high_chunk3",
+      "tool": "celltypist_annotate_cells",
+      "arguments": {
+        "adata_path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/infant_pbmc_log1p_cp10k_chunk3_graph.h5ad",
+        "model": "Immune_All_High.pkl",
+        "majority_voting": true,
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs"
+      },
+      "seconds": 19.8,
+      "result": {
+        "message": "Annotated 51038 cells with Immune_All_High.pkl (best match)",
+        "reference": "https://github.com/Teichlab/celltypist/blob/fe357564a6625d3b1732a022fd39f18e55696e80/docs/notebook/celltypist_tutorial.ipynb",
+        "artifacts": [
+          {
+            "description": "per-cell predicted labels (and over_clustering, majority_voting when run)",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/celltypist_annotate_cells_20261029-213920_q78jnjz3/predicted_labels.csv"
+          },
+          {
+            "description": "cell-by-cell-type decision scores",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/celltypist_annotate_cells_20261029-213920_q78jnjz3/decision_matrix.csv"
+          },
+          {
+            "description": "cell-by-cell-type probabilities",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/celltypist_annotate_cells_20261029-213920_q78jnjz3/probability_matrix.csv"
+          },
+          {
+            "description": "input AnnData with predicted labels and conf_score in obs",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/celltypist_annotate_cells_20261029-213920_q78jnjz3/annotated.h5ad"
+          }
+        ],
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/celltypist_annotate_cells_20261029-213920_q78jnjz3",
+        "n_cells": 51038,
+        "n_model_cell_types": 32,
+        "model": "Immune_All_High.pkl",
+        "model_file": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/celltypist_home/data/models/Immune_All_High.pkl",
+        "mode": "best match",
+        "majority_voting_requested": true,
+        "majority_voting_performed": true,
+        "label_frequencies": {
+          "predicted_labels": [
+            {
+              "celltype": "T cells",
+              "counts": 34159
+            },
+            {
+              "celltype": "B cells",
+              "counts": 7250
+            },
+            {
+              "celltype": "Monocytes",
+              "counts": 5499
+            },
+            {
+              "celltype": "ILC",
+              "counts": 3633
+            },
+            {
+              "celltype": "HSC/MPP",
+              "counts": 118
+            },
+            {
+              "celltype": "Megakaryocytes/platelets",
+              "counts": 97
+            },
+            {
+              "celltype": "DC",
+              "counts": 92
+            },
+            {
+              "celltype": "pDC",
+              "counts": 91
+            },
+            {
+              "celltype": "Plasma cells",
+              "counts": 36
+            },
+            {
+              "celltype": "Erythroid",
+              "counts": 18
+            },
+            {
+              "celltype": "Cycling cells",
+              "counts": 18
+            },
+            {
+              "celltype": "B-cell lineage",
+              "counts": 12
+            },
+            {
+              "celltype": "Mast cells",
+              "counts": 5
+            },
+            {
+              "celltype": "ETP",
+              "counts": 2
+            },
+            {
+              "celltype": "Early MK",
+              "counts": 2
+            },
+            {
+              "celltype": "Myelocytes",
+              "counts": 2
+            },
+            {
+              "celltype": "Double-negative thymocytes",
+              "counts": 2
+            },
+            {
+              "celltype": "Macrophages",
+              "counts": 1
+            },
+            {
+              "celltype": "Megakaryocyte precursor",
+              "counts": 1
+            }
+          ],
+          "majority_voting": [
+            {
+              "celltype": "T cells",
+              "counts": 34318
+            },
+            {
+              "celltype": "B cells",
+              "counts": 7250
+            },
+            {
+              "celltype": "Monocytes",
+              "counts": 5473
+            },
+            {
+              "celltype": "ILC",
+              "counts": 3494
+            },
+            {
+              "celltype": "Megakaryocytes/platelets",
+              "counts": 118
+            },
+            {
+              "celltype": "HSC/MPP",
+              "counts": 117
+            },
+            {
+              "celltype": "DC",
+              "counts": 116
+            },
+            {
+              "celltype": "pDC",
+              "counts": 91
+            },
+            {
+              "celltype": "Plasma cells",
+              "counts": 36
+            },
+            {
+              "celltype": "Erythroid",
+              "counts": 16
+            },
+            {
+              "celltype": "B-cell lineage",
+              "counts": 9
+            }
+          ]
+        },
+        "over_clustering_source": "celltypist Leiden over-clustering",
+        "n_over_clusters": 352,
+        "min_prop": 0.0
+      }
+    },
+    {
+      "name": "compare_high_chunk3",
+      "tool": "celltypist_compare_with_reference",
+      "arguments": {
+        "annotation_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/celltypist_annotate_cells_20261029-213920_q78jnjz3",
+        "reference_key": "SCs",
+        "use_as_prediction": "majority_voting",
+        "plot_group_probabilities": false,
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs"
+      },
+      "seconds": 1.8,
+      "result": {
+        "message": "Compared majority_voting with obs['SCs'] for 51038 cells: 40 reference groups x 11 predicted labels.",
+        "reference": "https://github.com/Teichlab/celltypist/blob/fe357564a6625d3b1732a022fd39f18e55696e80/docs/notebook/celltypist_tutorial_ml.ipynb",
+        "artifacts": [
+          {
+            "description": "CellTypist label-transfer dot plot (majority_voting rows vs SCs columns)",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/compare_with_reference_20261029_213926_1z0vhdhj/dotplot.png"
+          },
+          {
+            "description": "Dot sizes: fraction of each reference group assigned to each predicted label",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/compare_with_reference_20261029_213926_1z0vhdhj/dotplot_fraction.csv"
+          },
+          {
+            "description": "Dot colours: mean probability of the predicted label within each reference group",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/compare_with_reference_20261029_213926_1z0vhdhj/dotplot_mean_probability.csv"
+          },
+          {
+            "description": "Cell counts: SCs (rows) x majority_voting (columns)",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/compare_with_reference_20261029_213926_1z0vhdhj/crosstab.csv"
+          }
+        ],
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/GSE206289/mcp_runs/compare_with_reference_20261029_213926_1z0vhdhj",
+        "n_cells": 51038,
+        "reference_key": "SCs",
+        "use_as_prediction": "majority_voting",
+        "n_reference_groups": 40,
+        "n_predicted_labels": 11,
+        "n_cells_missing_reference": 0,
+        "reference_group_sizes": {
+          "B_cells_SC0": 3907,
+          "B_cells_SC1": 955,
+          "B_cells_SC2": 449,
+          "B_cells_SC3": 1723,
+          "B_cells_SC4": 226,
+          "CD4_SC0": 11060,
+          "CD4_SC1": 5169,
+          "CD4_SC2": 6267,
+          "CD4_SC3": 2865,
+          "CD8_GzK": 443,
+          "CD8_ISGhi": 362,
+          "CD8_NAIVE": 7674,
+          "CD8_Prolif": 409,
+          "CD8_TEMRA": 253,
+          "CD14_mono_SC0": 1408,
+          "CD14_mono_SC1": 1250,
+          "CD14_mono_SC2": 592,
+          "CD14_mono_SC3": 15,
+          "CD16_mono_SC0": 1297,
+          "CD16_mono_SC1": 553,
+          "CD16_mono_SC2": 376,
+          "Eryth": 14,
+          "HSCs": 120,
+          "Mgk": 108,
+          "NK_SC0": 1495,
+          "NK_SC1": 982,
+          "NK_SC2": 439,
+          "NK_SC3": 402,
+          "PCs_SC0": 25,
+          "PCs_SC1": 7,
+          "PCs_SC2": 4,
+          "cDC_SC0": 13,
+          "cDC_SC1": 17,
+          "cDC_SC2": 12,
+          "cDC_SC3": 27,
+          "cDC_SC4": 21,
+          "cDC_SC5": 3,
+          "cDC_SC6": 6,
+          "pDC_SC0": 73,
+          "pDC_SC1": 17
+        }
+      }
+    }
+  ]
+}

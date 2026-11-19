@@ -1,0 +1,424 @@
+{
+ "expectations": {
+  "E1": {
+   "pass": true,
+   "evidence": {
+    "overall": 0.9917
+   }
+  },
+  "E2": {
+   "pass": true,
+   "evidence": {
+    "per_group": {
+     "CD4 Naive": {
+      "agreement": 1.0,
+      "cells": 1382
+     },
+     "CD4 TCM": {
+      "agreement": 1.0,
+      "cells": 1113
+     },
+     "CD4 TEM": {
+      "agreement": 1.0,
+      "cells": 286
+     },
+     "CD8 Naive": {
+      "agreement": 1.0,
+      "cells": 1354
+     },
+     "CD8 TEM_1": {
+      "agreement": 1.0,
+      "cells": 322
+     },
+     "CD8 TEM_2": {
+      "agreement": 1.0,
+      "cells": 315
+     },
+     "CD14 Mono": {
+      "agreement": 1.0,
+      "cells": 2554
+     },
+     "CD16 Mono": {
+      "agreement": 1.0,
+      "cells": 442
+     },
+     "Intermediate B": {
+      "agreement": 1.0,
+      "cells": 300
+     },
+     "MAIT": {
+      "agreement": 1.0,
+      "cells": 130
+     },
+     "Memory B": {
+      "agreement": 1.0,
+      "cells": 298
+     },
+     "NK": {
+      "agreement": 0.9132,
+      "cells": 403
+     },
+     "Naive B": {
+      "agreement": 1.0,
+      "cells": 125
+     },
+     "Treg": {
+      "agreement": 1.0,
+      "cells": 157
+     },
+     "cDC": {
+      "agreement": 0.8667,
+      "cells": 180
+     },
+     "gdT": {
+      "agreement": 0.972,
+      "cells": 143
+     },
+     "pDC": {
+      "agreement": 1.0,
+      "cells": 98
+     }
+    },
+    "below_bar": []
+   }
+  },
+  "E3": {
+   "pass": true,
+   "evidence": {
+    "overall": 0.8765
+   }
+  }
+ },
+ "verified_sensible": true,
+ "report_only": {
+  "per_label_high": {
+   "CD4 Naive": {
+    "agreement": 1.0,
+    "cells": 1382
+   },
+   "CD4 TCM": {
+    "agreement": 1.0,
+    "cells": 1113
+   },
+   "CD4 TEM": {
+    "agreement": 1.0,
+    "cells": 286
+   },
+   "CD8 Naive": {
+    "agreement": 1.0,
+    "cells": 1354
+   },
+   "CD8 TEM_1": {
+    "agreement": 1.0,
+    "cells": 322
+   },
+   "CD8 TEM_2": {
+    "agreement": 1.0,
+    "cells": 315
+   },
+   "CD14 Mono": {
+    "agreement": 1.0,
+    "cells": 2554
+   },
+   "CD16 Mono": {
+    "agreement": 1.0,
+    "cells": 442
+   },
+   "HSPC": {
+    "agreement": 0.0,
+    "cells": 17
+   },
+   "Intermediate B": {
+    "agreement": 1.0,
+    "cells": 300
+   },
+   "MAIT": {
+    "agreement": 1.0,
+    "cells": 130
+   },
+   "Memory B": {
+    "agreement": 1.0,
+    "cells": 298
+   },
+   "NK": {
+    "agreement": 0.9132,
+    "cells": 403
+   },
+   "Naive B": {
+    "agreement": 1.0,
+    "cells": 125
+   },
+   "Plasma": {
+    "agreement": 1.0,
+    "cells": 12
+   },
+   "Treg": {
+    "agreement": 1.0,
+    "cells": 157
+   },
+   "cDC": {
+    "agreement": 0.8667,
+    "cells": 180
+   },
+   "gdT": {
+    "agreement": 0.972,
+    "cells": 143
+   },
+   "pDC": {
+    "agreement": 1.0,
+    "cells": 98
+   }
+  },
+  "labels_below_50_cells": {
+   "HSPC": {
+    "agreement": 0.0,
+    "cells": 17
+   },
+   "Plasma": {
+    "agreement": 1.0,
+    "cells": 12
+   }
+  },
+  "per_label_low": {
+   "CD4 Naive": {
+    "agreement": 0.9631,
+    "cells": 1382
+   },
+   "CD4 TCM": {
+    "agreement": 0.8715,
+    "cells": 1113
+   },
+   "CD4 TEM": {
+    "agreement": 0.7622,
+    "cells": 286
+   },
+   "CD8 Naive": {
+    "agreement": 0.8863,
+    "cells": 1354
+   },
+   "CD8 TEM_1": {
+    "agreement": 0.7795,
+    "cells": 322
+   },
+   "CD8 TEM_2": {
+    "agreement": 0.9968,
+    "cells": 315
+   },
+   "CD14 Mono": {
+    "agreement": 0.9886,
+    "cells": 2554
+   },
+   "CD16 Mono": {
+    "agreement": 0.9661,
+    "cells": 442
+   },
+   "HSPC": {
+    "agreement": 1.0,
+    "cells": 17
+   },
+   "Intermediate B": {
+    "agreement": 1.0,
+    "cells": 300
+   },
+   "MAIT": {
+    "agreement": 0.8385,
+    "cells": 130
+   },
+   "Memory B": {
+    "agreement": 0.0235,
+    "cells": 298
+   },
+   "NK": {
+    "agreement": 0.9132,
+    "cells": 403
+   },
+   "Naive B": {
+    "agreement": 0.008,
+    "cells": 125
+   },
+   "Plasma": {
+    "agreement": 1.0,
+    "cells": 12
+   },
+   "Treg": {
+    "agreement": 0.879,
+    "cells": 157
+   },
+   "cDC": {
+    "agreement": 0.8667,
+    "cells": 180
+   },
+   "gdT": {
+    "agreement": 0.0,
+    "cells": 143
+   },
+   "pDC": {
+    "agreement": 1.0,
+    "cells": 98
+   }
+  },
+  "per_cell_no_voting_overall_high": 0.9883,
+  "per_cell_no_voting_overall_low": 0.8212,
+  "high_top_labels_per_author_label": {
+   "CD4 Naive": {
+    "T cells": 1382
+   },
+   "CD4 TCM": {
+    "T cells": 1113
+   },
+   "CD4 TEM": {
+    "T cells": 286
+   },
+   "CD8 Naive": {
+    "T cells": 1354
+   },
+   "CD8 TEM_1": {
+    "T cells": 322
+   },
+   "CD8 TEM_2": {
+    "T cells": 315
+   },
+   "CD14 Mono": {
+    "Monocytes": 2554
+   },
+   "CD16 Mono": {
+    "Monocytes": 442
+   },
+   "HSPC": {
+    "Megakaryocyte precursor": 17
+   },
+   "Intermediate B": {
+    "B cells": 300
+   },
+   "MAIT": {
+    "T cells": 130
+   },
+   "Memory B": {
+    "B cells": 298
+   },
+   "NK": {
+    "ILC": 368,
+    "T cells": 35
+   },
+   "Naive B": {
+    "B cells": 125
+   },
+   "Plasma": {
+    "Plasma cells": 12
+   },
+   "Treg": {
+    "T cells": 157
+   },
+   "cDC": {
+    "DC": 156,
+    "Monocytes": 24
+   },
+   "gdT": {
+    "T cells": 139,
+    "ILC": 4
+   },
+   "pDC": {
+    "pDC": 98
+   }
+  },
+  "low_top_labels_per_author_label": {
+   "CD4 Naive": {
+    "Tcm/Naive helper T cells": 1331,
+    "Tcm/Naive cytotoxic T cells": 42,
+    "Regulatory T cells": 8
+   },
+   "CD4 TCM": {
+    "Tcm/Naive helper T cells": 970,
+    "Tem/Effector helper T cells": 115,
+    "Regulatory T cells": 15
+   },
+   "CD4 TEM": {
+    "Tem/Effector helper T cells": 218,
+    "Tcm/Naive helper T cells": 66,
+    "MAIT cells": 1
+   },
+   "CD8 Naive": {
+    "Tcm/Naive cytotoxic T cells": 1200,
+    "Tcm/Naive helper T cells": 152,
+    "Tem/Trm cytotoxic T cells": 2
+   },
+   "CD8 TEM_1": {
+    "Tem/Trm cytotoxic T cells": 226,
+    "Tcm/Naive helper T cells": 55,
+    "Tem/Temra cytotoxic T cells": 25
+   },
+   "CD8 TEM_2": {
+    "Tem/Temra cytotoxic T cells": 302,
+    "Tem/Trm cytotoxic T cells": 12,
+    "Regulatory T cells": 1
+   },
+   "CD14 Mono": {
+    "Classical monocytes": 2525,
+    "Non-classical monocytes": 29
+   },
+   "CD16 Mono": {
+    "Non-classical monocytes": 427,
+    "Classical monocytes": 15
+   },
+   "HSPC": {
+    "HSC/MPP": 17
+   },
+   "Intermediate B": {
+    "Memory B cells": 299,
+    "Naive B cells": 1
+   },
+   "MAIT": {
+    "MAIT cells": 109,
+    "Tem/Temra cytotoxic T cells": 13,
+    "Tcm/Naive helper T cells": 4
+   },
+   "Memory B": {
+    "Naive B cells": 291,
+    "Memory B cells": 7
+   },
+   "NK": {
+    "CD16+ NK cells": 347,
+    "Tem/Temra cytotoxic T cells": 25,
+    "CD16- NK cells": 21
+   },
+   "Naive B": {
+    "Memory B cells": 124,
+    "Naive B cells": 1
+   },
+   "Plasma": {
+    "Plasma cells": 12
+   },
+   "Treg": {
+    "Regulatory T cells": 138,
+    "Tcm/Naive helper T cells": 16,
+    "Tem/Effector helper T cells": 3
+   },
+   "cDC": {
+    "DC2": 156,
+    "Classical monocytes": 24
+   },
+   "gdT": {
+    "Tem/Temra cytotoxic T cells": 137,
+    "CD16+ NK cells": 4,
+    "Tcm/Naive helper T cells": 1
+   },
+   "pDC": {
+    "pDC": 98
+   }
+  },
+  "annotate_call_summaries": {
+   "annotate_high": {
+    "n_cells": 9631
+   },
+   "annotate_low": {
+    "n_cells": 9631
+   }
+  }
+ },
+ "post_hoc_not_scored": {
+  "added_after_scoring": "2026-10-29 PDT; all expectations passed, this explains the low per-label Immune_All_Low agreement for B cells",
+  "observation": "Immune_All_Low called author 'Naive B' cells Memory B cells (124/125) and author 'Memory B' cells Naive B cells (291/298). Mean log1p CP10k, author Naive B vs Memory B: IGHD 0.20 vs 2.06, TCL1A 0.03 vs 1.35, FCER2 0.77 vs 1.56, IL4R 0.32 vs 1.73, CD27 0.32 vs 0.04, IGHG1 0.93 vs 0.02, IGHA1 0.70 vs 0.20, AIM2 0.97 vs 0.04, TNFRSF13B 0.30 vs 0.00.",
+  "interpretation": "Every canonical marker points the other way from the deposited label: the cells labelled 'Memory B' have a naive profile (IgD+, TCL1A+, CD23+, CD27-) and those labelled 'Naive B' a class-switched memory profile. The deposited Naive/Memory B labels appear swapped, and CellTypist's calls agree with the markers. Where the swap arose (Seurat label transfer or later relabelling) was not checked.",
+  "other": "gdT (143) called Tem/Temra cytotoxic T cells at Low level, a known ambiguity for blood V-delta-2 cells; HSPC (17) called Megakaryocyte precursor at High level but HSC/MPP at Low."
+ }
+}

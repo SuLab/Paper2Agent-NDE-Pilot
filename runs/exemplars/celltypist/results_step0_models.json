@@ -1,0 +1,1135 @@
+{
+  "server": "/home/asu/Science/paper2agent-runs/exemplars/servers/celltypist-mcp/src/celltypist_mcp.py",
+  "python": "/home/asu/Science/paper2agent-runs/exemplars/servers/celltypist-mcp/.venv/bin/python",
+  "tools": [
+    "celltypist_annotate_cells",
+    "celltypist_compare_with_reference",
+    "celltypist_inspect_model",
+    "celltypist_list_models",
+    "celltypist_train_model"
+  ],
+  "calls": [
+    {
+      "name": "models",
+      "tool": "celltypist_list_models",
+      "arguments": {
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/models_mcp_runs"
+      },
+      "seconds": 1.3,
+      "result": {
+        "message": "61 built-in CellTypist models listed",
+        "reference": "https://github.com/Teichlab/celltypist/blob/fe357564a6625d3b1732a022fd39f18e55696e80/docs/notebook/celltypist_tutorial.ipynb",
+        "artifacts": [
+          {
+            "description": "model filenames and descriptions",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/models_mcp_runs/celltypist_list_models_20261029-212021_b6lysixt/models_description.csv"
+          }
+        ],
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/models_mcp_runs/celltypist_list_models_20261029-212021_b6lysixt",
+        "n_models": 61,
+        "default_model": "Immune_All_Low.pkl",
+        "index_path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/celltypist_home/data/models/models.json",
+        "models": [
+          {
+            "model": "Immune_All_Low.pkl",
+            "description": "immune sub-populations combined from 20 tissues of 18 studies"
+          },
+          {
+            "model": "Immune_All_High.pkl",
+            "description": "immune populations combined from 20 tissues of 18 studies"
+          },
+          {
+            "model": "Adult_COVID19_PBMC.pkl",
+            "description": "peripheral blood mononuclear cell types from COVID-19 patients and healthy controls"
+          },
+          {
+            "model": "Adult_CynomolgusMacaque_Hippocampus.pkl",
+            "description": "cell types from the hippocampus of adult cynomolgus monkeys (Macaca fascicularis)"
+          },
+          {
+            "model": "Adult_Human_MTG.pkl",
+            "description": "cell types and subtypes (10x-based) from the adult human middle temporal gyrus"
+          },
+          {
+            "model": "Adult_Human_PancreaticIslet.pkl",
+            "description": "cell types from pancreatic islets of healthy adult humans"
+          },
+          {
+            "model": "Adult_Human_PrefrontalCortex.pkl",
+            "description": "cell types and subtypes from the adult human dorsolateral prefrontal cortex"
+          },
+          {
+            "model": "Adult_Human_Skin.pkl",
+            "description": "cell types from human healthy adult skin"
+          },
+          {
+            "model": "Adult_Human_Vascular.pkl",
+            "description": "vascular populations combined from multiple adult human organs"
+          },
+          {
+            "model": "Adult_Mouse_Gut.pkl",
+            "description": "cell types in the adult mouse gut combined from eight datasets"
+          },
+          {
+            "model": "Adult_Mouse_OlfactoryBulb.pkl",
+            "description": "cell types from the olfactory bulb of adult mice"
+          },
+          {
+            "model": "Adult_Pig_Hippocampus.pkl",
+            "description": "cell types from the adult pig hippocampus"
+          },
+          {
+            "model": "Adult_RhesusMacaque_Hippocampus.pkl",
+            "description": "cell types from the hippocampus of adult rhesus monkeys (Macaca mulatta)"
+          },
+          {
+            "model": "Adult_cHSPCs_Illumina.pkl",
+            "description": "human circulating hematopoietic stem and progenitor cell types in aging, cytopenia, and myelodysplastic syndrome (Illumina)"
+          },
+          {
+            "model": "Adult_cHSPCs_Ultima.pkl",
+            "description": "human circulating hematopoietic stem and progenitor cell types in aging, cytopenia, and myelodysplastic syndrome (Ultima)"
+          },
+          {
+            "model": "Autopsy_COVID19_Lung.pkl",
+            "description": "cell types from the lungs of 16 SARS-CoV-2 infected COVID-19 autopsy adult donors"
+          },
+          {
+            "model": "COVID19_HumanChallenge_Blood.pkl",
+            "description": "detailed blood cell states from 16 individuals after being challenged with SARS-CoV-2"
+          },
+          {
+            "model": "COVID19_Immune_Landscape.pkl",
+            "description": "immune subtypes from lung and blood of COVID-19 patients and healthy controls"
+          },
+          {
+            "model": "Cells_Adult_Breast.pkl",
+            "description": "cell types from the adult human breast"
+          },
+          {
+            "model": "Cells_Fetal_Lung.pkl",
+            "description": "cell types from human embryonic and fetal lungs"
+          },
+          {
+            "model": "Cells_Human_Tonsil.pkl",
+            "description": "tonsillar cell types from humans (3-65 years)"
+          },
+          {
+            "model": "Cells_Intestinal_Tract.pkl",
+            "description": "intestinal cells from fetal, pediatric (healthy and Crohn's disease) and adult human gut"
+          },
+          {
+            "model": "Cells_Lung_Airway.pkl",
+            "description": "cell populations from scRNA-seq of five locations of the human lungs and airways"
+          },
+          {
+            "model": "Developing_Human_Brain.pkl",
+            "description": "cell types from the first-trimester developing human brain"
+          },
+          {
+            "model": "Developing_Human_Gonads.pkl",
+            "description": "cell types of human gonadal and adjacent extragonadal tissue from the first and second trimesters of gestation"
+          },
+          {
+            "model": "Developing_Human_Hippocampus.pkl",
+            "description": "cell types from the developing human hippocampus"
+          },
+          {
+            "model": "Developing_Human_Organs.pkl",
+            "description": "cell types of five endoderm-derived organs in developing humans from 7\u201321 post-conception weeks"
+          },
+          {
+            "model": "Developing_Human_Thymus.pkl",
+            "description": "cell populations in embryonic, fetal, pediatric, and adult stages of the human thymus"
+          },
+          {
+            "model": "Developing_Mouse_Brain.pkl",
+            "description": "cell types from the embryonic mouse brain between gastrulation and birth"
+          },
+          {
+            "model": "Developing_Mouse_Hippocampus.pkl",
+            "description": "cell types from the mouse hippocampus at postnatal day 7"
+          },
+          {
+            "model": "Fetal_Human_AdrenalGlands.pkl",
+            "description": "cell types of human fetal adrenal glands from 8 to 14 post-conceptional weeks"
+          },
+          {
+            "model": "Fetal_Human_Pancreas.pkl",
+            "description": "pancreatic cell types from human embryos at 9-19 weeks post conception"
+          },
+          {
+            "model": "Fetal_Human_Pituitary.pkl",
+            "description": "cell types of human fetal pituitaries from 7 to 25 weeks postfertilization"
+          },
+          {
+            "model": "Fetal_Human_Retina.pkl",
+            "description": "cell types from human fetal neural retina and retinal pigment epithelium"
+          },
+          {
+            "model": "Fetal_Human_Skin.pkl",
+            "description": "cell types from developing human fetal skin"
+          },
+          {
+            "model": "Healthy_Adult_Heart.pkl",
+            "description": "cell types from eight anatomical regions of the healthy adult human heart"
+          },
+          {
+            "model": "Healthy_COVID19_PBMC.pkl",
+            "description": "peripheral blood mononuclear cell types from healthy and COVID-19 individuals"
+          },
+          {
+            "model": "Healthy_Human_Liver.pkl",
+            "description": "cell types from scRNA-seq and snRNA-seq of the adult human liver"
+          },
+          {
+            "model": "Healthy_Mouse_Liver.pkl",
+            "description": "cell types from scRNA-seq and snRNA-seq of the healthy murine liver"
+          },
+          {
+            "model": "Human_AdultAged_Hippocampus.pkl",
+            "description": "cell types from the hippocampus of adult and aged humans"
+          },
+          {
+            "model": "Human_Colorectal_Cancer.pkl",
+            "description": "cell types of colon tissues from patients with colorectal cancer"
+          },
+          {
+            "model": "Human_Developmental_Retina.pkl",
+            "description": "cell types from human fetal retina"
+          },
+          {
+            "model": "Human_Embryonic_YolkSac.pkl",
+            "description": "cell types of the human yolk sac from 4-8 post-conception weeks"
+          },
+          {
+            "model": "Human_Endometrium_Atlas.pkl",
+            "description": "endometrial cell types integrated from seven datasets across the menstrual cycle"
+          },
+          {
+            "model": "Human_IPF_Lung.pkl",
+            "description": "cell types from idiopathic pulmonary fibrosis, chronic obstructive pulmonary disease, and healthy lungs of adult humans"
+          },
+          {
+            "model": "Human_Longitudinal_Hippocampus.pkl",
+            "description": "cell types from the adult human anterior and posterior hippocampus"
+          },
+          {
+            "model": "Human_Lung_Atlas.pkl",
+            "description": "integrated Human Lung Cell Atlas (HLCA) combining multiple datasets of the healthy respiratory system"
+          },
+          {
+            "model": "Human_PF_Lung.pkl",
+            "description": "cell types from different forms of pulmonary fibrosis lungs of adult humans"
+          },
+          {
+            "model": "Human_Placenta_Decidua.pkl",
+            "description": "cell types from first-trimester human placentas with matched maternal blood and decidua"
+          },
+          {
+            "model": "Lethal_COVID19_Lung.pkl",
+            "description": "cell types from the lungs of individuals who died of COVID-19 and control individuals"
+          },
+          {
+            "model": "Mouse_Dendritic_Subtypes.pkl",
+            "description": "dendritic cell subtypes integrated from 9 datasets across murine spleen, bone marrow, blood, and lung tissue"
+          },
+          {
+            "model": "Mouse_Dentate_Gyrus.pkl",
+            "description": "cell types from the dentate gyrus in perinatal, juvenile, and adult mice"
+          },
+          {
+            "model": "Mouse_Isocortex_Hippocampus.pkl",
+            "description": "cell types from the adult mouse isocortex (neocortex) and hippocampal formation"
+          },
+          {
+            "model": "Mouse_Postnatal_DentateGyrus.pkl",
+            "description": "cell types from the mouse dentate gyrus in postnatal days 12-35"
+          },
+          {
+            "model": "Mouse_Whole_Brain.pkl",
+            "description": "cell types from the whole adult mouse brain"
+          },
+          {
+            "model": "Nuclei_Human_InnerEar.pkl",
+            "description": "cell types from human inner ear at fetal age weeks 7.5 and 9.2 as well as adult"
+          },
+          {
+            "model": "Nuclei_Lung_Airway.pkl",
+            "description": "cell populations from snRNA-seq of five locations of the human lungs and airways"
+          },
+          {
+            "model": "PaediatricAdult_COVID19_Airway.pkl",
+            "description": "cell types in the airway of paediatric and adult patients with COVID-19 and healthy controls"
+          },
+          {
+            "model": "PaediatricAdult_COVID19_PBMC.pkl",
+            "description": "peripheral blood mononuclear cell types of paediatric and adult patients with COVID-19 and healthy controls"
+          },
+          {
+            "model": "Pan_Fetal_Human.pkl",
+            "description": "stromal and immune populations from the human fetus"
+          },
+          {
+            "model": "Thymus_Allograft_PBMC.pkl",
+            "description": "cell types from cultured, transplanted and control thymus tissue, patient-derived longitudinal PBMC, and control PBMC"
+          }
+        ]
+      }
+    },
+    {
+      "name": "inspect_high",
+      "tool": "celltypist_inspect_model",
+      "arguments": {
+        "model": "Immune_All_High.pkl",
+        "top_n": 3,
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/models_mcp_runs"
+      },
+      "seconds": 2.1,
+      "result": {
+        "message": "Model with 32 cell types and 6639 features; top 3 driving genes extracted for 32 cell types",
+        "reference": "https://github.com/Teichlab/celltypist/blob/fe357564a6625d3b1732a022fd39f18e55696e80/docs/notebook/celltypist_tutorial.ipynb",
+        "artifacts": [
+          {
+            "description": "top driving genes per cell type",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/models_mcp_runs/celltypist_inspect_model_20261029-212024_5pztamck/top_markers.csv"
+          }
+        ],
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/models_mcp_runs/celltypist_inspect_model_20261029-212024_5pztamck",
+        "model": "Immune_All_High.pkl",
+        "model_file": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/celltypist_home/data/models/Immune_All_High.pkl",
+        "description": {
+          "date": "2022-07-16 08:53:00.959521",
+          "details": "immune populations combined from 20 tissues of 18 studies",
+          "url": "https://celltypist.cog.sanger.ac.uk/models/Pan_Immune_CellTypist/v2/Immune_All_High.pkl",
+          "source": "https://doi.org/10.1126/science.abl5197",
+          "version": "v2",
+          "number_celltypes": "32"
+        },
+        "n_cell_types": 32,
+        "n_features": 6639,
+        "cell_types": [
+          "B cells",
+          "B-cell lineage",
+          "Cycling cells",
+          "DC",
+          "DC precursor",
+          "Double-negative thymocytes",
+          "Double-positive thymocytes",
+          "ETP",
+          "Early MK",
+          "Endothelial cells",
+          "Epithelial cells",
+          "Erythrocytes",
+          "Erythroid",
+          "Fibroblasts",
+          "Granulocytes",
+          "HSC/MPP",
+          "ILC",
+          "ILC precursor",
+          "MNP",
+          "Macrophages",
+          "Mast cells",
+          "Megakaryocyte precursor",
+          "Megakaryocytes/platelets",
+          "Mono-mac",
+          "Monocyte precursor",
+          "Monocytes",
+          "Myelocytes",
+          "Plasma cells",
+          "Promyelocytes",
+          "T cells",
+          "pDC",
+          "pDC precursor"
+        ],
+        "top_markers": {
+          "B cells": [
+            "NIBAN3",
+            "LINC00926",
+            "CD74"
+          ],
+          "B-cell lineage": [
+            "IGLL1",
+            "VPREB1",
+            "NPY"
+          ],
+          "Cycling cells": [
+            "IGKC",
+            "PCLAF",
+            "STMN1"
+          ],
+          "DC": [
+            "CST3",
+            "HLA-DQA1",
+            "GPX1"
+          ],
+          "DC precursor": [
+            "PCLAF",
+            "RNASE2",
+            "RP11-1275H24.3"
+          ],
+          "Double-negative thymocytes": [
+            "PTCRA",
+            "IGLL1",
+            "CD99"
+          ],
+          "Double-positive thymocytes": [
+            "SMPD3",
+            "SH3TC1",
+            "CD1B"
+          ],
+          "ETP": [
+            "ACY3",
+            "LINC01644",
+            "AL512306.2"
+          ],
+          "Early MK": [
+            "AC098614.1",
+            "PCP2",
+            "CIB3"
+          ],
+          "Endothelial cells": [
+            "SELE",
+            "RAMP3",
+            "ACKR1"
+          ],
+          "Epithelial cells": [
+            "PSMB11",
+            "FOXN1",
+            "ASCL1"
+          ],
+          "Erythrocytes": [
+            "CTA-363E6.6",
+            "RP11-797H7.5",
+            "CTA-392E5.1"
+          ],
+          "Erythroid": [
+            "FAM178B",
+            "KLF1",
+            "ANKRD34B"
+          ],
+          "Fibroblasts": [
+            "NTRK2",
+            "SMOC2",
+            "DPT"
+          ],
+          "Granulocytes": [
+            "AC104809.2",
+            "CTAG2",
+            "AC006115.2"
+          ],
+          "HSC/MPP": [
+            "HBA2",
+            "HBG2",
+            "HBA1"
+          ],
+          "ILC": [
+            "NKG7",
+            "TYROBP",
+            "GNLY"
+          ],
+          "ILC precursor": [
+            "RBM24",
+            "KIAA0087",
+            "HPN"
+          ],
+          "MNP": [
+            "MTRNR2L10",
+            "AL109914.1",
+            "AC008040.1"
+          ],
+          "Macrophages": [
+            "AC026369.3",
+            "GNLY",
+            "LPL"
+          ],
+          "Mast cells": [
+            "AL157895.1",
+            "TPSAB1",
+            "IL1RL1"
+          ],
+          "Megakaryocyte precursor": [
+            "FCER1A",
+            "AC022126.1",
+            "ADRA2A"
+          ],
+          "Megakaryocytes/platelets": [
+            "AL157895.1",
+            "AC103858.3",
+            "AL512306.2"
+          ],
+          "Mono-mac": [
+            "NKG7",
+            "KLRB1",
+            "HLA-DRA"
+          ],
+          "Monocyte precursor": [
+            "RETN",
+            "FCN1",
+            "AC018754.1"
+          ],
+          "Monocytes": [
+            "MARC1",
+            "AC020656.1",
+            "S100A9"
+          ],
+          "Myelocytes": [
+            "LYZ",
+            "FTH1",
+            "MT-RNR2"
+          ],
+          "Plasma cells": [
+            "TXNDC5",
+            "IGHA2",
+            "MZB1"
+          ],
+          "Promyelocytes": [
+            "PRTN3",
+            "AL136456.1",
+            "AC092068.2"
+          ],
+          "T cells": [
+            "CD3E",
+            "PRKCQ-AS1",
+            "MALAT1"
+          ],
+          "pDC": [
+            "SCT",
+            "LRRC26",
+            "RP11-1070N10.3"
+          ],
+          "pDC precursor": [
+            "MYBPH",
+            "AC125437.1",
+            "AP002026.1"
+          ]
+        }
+      }
+    },
+    {
+      "name": "inspect_low",
+      "tool": "celltypist_inspect_model",
+      "arguments": {
+        "model": "Immune_All_Low.pkl",
+        "top_n": 3,
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/models_mcp_runs"
+      },
+      "seconds": 9.0,
+      "result": {
+        "message": "Model with 98 cell types and 6639 features; top 3 driving genes extracted for 98 cell types",
+        "reference": "https://github.com/Teichlab/celltypist/blob/fe357564a6625d3b1732a022fd39f18e55696e80/docs/notebook/celltypist_tutorial.ipynb",
+        "artifacts": [
+          {
+            "description": "top driving genes per cell type",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/models_mcp_runs/celltypist_inspect_model_20261029-212033_7s00ml3o/top_markers.csv"
+          }
+        ],
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/models_mcp_runs/celltypist_inspect_model_20261029-212033_7s00ml3o",
+        "model": "Immune_All_Low.pkl",
+        "model_file": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/celltypist_home/data/models/Immune_All_Low.pkl",
+        "description": {
+          "date": "2022-07-16 00:20:42.927778",
+          "details": "immune sub-populations combined from 20 tissues of 18 studies",
+          "url": "https://celltypist.cog.sanger.ac.uk/models/Pan_Immune_CellTypist/v2/Immune_All_Low.pkl",
+          "source": "https://doi.org/10.1126/science.abl5197",
+          "version": "v2",
+          "number_celltypes": "98"
+        },
+        "n_cell_types": 98,
+        "n_features": 6639,
+        "cell_types": [
+          "Age-associated B cells",
+          "Alveolar macrophages",
+          "B cells",
+          "CD16+ NK cells",
+          "CD16- NK cells",
+          "CD8a/a",
+          "CD8a/b(entry)",
+          "CMP",
+          "CRTAM+ gamma-delta T cells",
+          "Classical monocytes",
+          "Cycling B cells",
+          "Cycling DCs",
+          "Cycling NK cells",
+          "Cycling T cells",
+          "Cycling gamma-delta T cells",
+          "Cycling monocytes",
+          "DC",
+          "DC precursor",
+          "DC1",
+          "DC2",
+          "DC3",
+          "Double-negative thymocytes",
+          "Double-positive thymocytes",
+          "ELP",
+          "ETP",
+          "Early MK",
+          "Early erythroid",
+          "Early lymphoid/T lymphoid",
+          "Endothelial cells",
+          "Epithelial cells",
+          "Erythrocytes",
+          "Erythrophagocytic macrophages",
+          "Fibroblasts",
+          "Follicular B cells",
+          "Follicular helper T cells",
+          "GMP",
+          "Germinal center B cells",
+          "Granulocytes",
+          "HSC/MPP",
+          "Hofbauer cells",
+          "ILC",
+          "ILC precursor",
+          "ILC1",
+          "ILC2",
+          "ILC3",
+          "Intermediate macrophages",
+          "Intestinal macrophages",
+          "Kidney-resident macrophages",
+          "Kupffer cells",
+          "Large pre-B cells",
+          "Late erythroid",
+          "MAIT cells",
+          "MEMP",
+          "MNP",
+          "Macrophages",
+          "Mast cells",
+          "Megakaryocyte precursor",
+          "Megakaryocyte-erythroid-mast cell progenitor",
+          "Megakaryocytes/platelets",
+          "Memory B cells",
+          "Memory CD4+ cytotoxic T cells",
+          "Mid erythroid",
+          "Migratory DCs",
+          "Mono-mac",
+          "Monocyte precursor",
+          "Monocytes",
+          "Myelocytes",
+          "NK cells",
+          "NKT cells",
+          "Naive B cells",
+          "Neutrophil-myeloid progenitor",
+          "Neutrophils",
+          "Non-classical monocytes",
+          "Plasma cells",
+          "Plasmablasts",
+          "Pre-pro-B cells",
+          "Pro-B cells",
+          "Proliferative germinal center B cells",
+          "Promyelocytes",
+          "Regulatory T cells",
+          "Small pre-B cells",
+          "T(agonist)",
+          "Tcm/Naive cytotoxic T cells",
+          "Tcm/Naive helper T cells",
+          "Tem/Effector helper T cells",
+          "Tem/Effector helper T cells PD1+",
+          "Tem/Temra cytotoxic T cells",
+          "Tem/Trm cytotoxic T cells",
+          "Transitional B cells",
+          "Transitional DC",
+          "Transitional NK",
+          "Treg(diff)",
+          "Trm cytotoxic T cells",
+          "Type 1 helper T cells",
+          "Type 17 helper T cells",
+          "gamma-delta T cells",
+          "pDC",
+          "pDC precursor"
+        ],
+        "top_markers": {
+          "Age-associated B cells": [
+            "HCK",
+            "EBI3",
+            "FGR"
+          ],
+          "Alveolar macrophages": [
+            "IFI30",
+            "MRC1",
+            "RND3"
+          ],
+          "B cells": [
+            "HBG2",
+            "HLA-DQA2",
+            "HBA2"
+          ],
+          "CD16+ NK cells": [
+            "FCER1G",
+            "GNLY",
+            "TYROBP"
+          ],
+          "CD16- NK cells": [
+            "TYROBP",
+            "LDB2",
+            "CCL3"
+          ],
+          "CD8a/a": [
+            "CD27",
+            "NUCB2",
+            "LEF1"
+          ],
+          "CD8a/b(entry)": [
+            "CD1E",
+            "ITM2A",
+            "SATB1"
+          ],
+          "CMP": [
+            "AL136456.1",
+            "SCART1",
+            "SIGLEC17P"
+          ],
+          "CRTAM+ gamma-delta T cells": [
+            "KLRD1",
+            "ITGAD",
+            "TYROBP"
+          ],
+          "Classical monocytes": [
+            "MARC1",
+            "AC020656.1",
+            "S100A9"
+          ],
+          "Cycling B cells": [
+            "DTX2P1-UPK3BP1-PMS2P11",
+            "BX640514.2",
+            "AL136456.1"
+          ],
+          "Cycling DCs": [
+            "MMP12",
+            "FTH1P8",
+            "MIR600HG"
+          ],
+          "Cycling NK cells": [
+            "PCLAF",
+            "IGKC",
+            "AC022126.1"
+          ],
+          "Cycling T cells": [
+            "PCLAF",
+            "AL136456.1",
+            "BASP1-AS1"
+          ],
+          "Cycling gamma-delta T cells": [
+            "SYCP1",
+            "XCR1",
+            "AC123595.1"
+          ],
+          "Cycling monocytes": [
+            "SOX17",
+            "TRBV10-1",
+            "AC111006.1"
+          ],
+          "DC": [
+            "FCER1A",
+            "GPX1",
+            "RGS1"
+          ],
+          "DC precursor": [
+            "PCLAF",
+            "RNASE2",
+            "ANKRD34B"
+          ],
+          "DC1": [
+            "CLEC9A",
+            "WFDC21P",
+            "AC005614.1"
+          ],
+          "DC2": [
+            "JAML",
+            "RPL41",
+            "PRDM16"
+          ],
+          "DC3": [
+            "AL136456.1",
+            "FCER1A",
+            "AC006115.2"
+          ],
+          "Double-negative thymocytes": [
+            "PTCRA",
+            "IGLL1",
+            "CD99"
+          ],
+          "Double-positive thymocytes": [
+            "SMPD3",
+            "SH3TC1",
+            "CD1B"
+          ],
+          "ELP": [
+            "FMO2",
+            "AC005614.1",
+            "NPTX2"
+          ],
+          "ETP": [
+            "ACY3",
+            "AC067945.4",
+            "FCRL4"
+          ],
+          "Early MK": [
+            "CCDC175",
+            "AC098614.1",
+            "LINC01644"
+          ],
+          "Early erythroid": [
+            "FAM178B",
+            "TRAV24",
+            "AC234582.1"
+          ],
+          "Early lymphoid/T lymphoid": [
+            "HBG2",
+            "HBA2",
+            "ATP5F1E"
+          ],
+          "Endothelial cells": [
+            "RAMP3",
+            "SELE",
+            "ACKR1"
+          ],
+          "Epithelial cells": [
+            "PAX1",
+            "FOXN1",
+            "ASCL1"
+          ],
+          "Erythrocytes": [
+            "RP11-797H7.5",
+            "CTA-392E5.1",
+            "CTA-363E6.6"
+          ],
+          "Erythrophagocytic macrophages": [
+            "SELENOP",
+            "IFI30",
+            "CCL24"
+          ],
+          "Fibroblasts": [
+            "DPT",
+            "SMOC2",
+            "SFRP1"
+          ],
+          "Follicular B cells": [
+            "MT-RNR2",
+            "IGHA1",
+            "JCHAIN"
+          ],
+          "Follicular helper T cells": [
+            "KLRB1",
+            "CH25H",
+            "MAF"
+          ],
+          "GMP": [
+            "NRG4",
+            "FOXH1",
+            "AC020978.7"
+          ],
+          "Germinal center B cells": [
+            "AC022126.1",
+            "CTAG2",
+            "LINC02029"
+          ],
+          "Granulocytes": [
+            "AC009226.1",
+            "CTAG2",
+            "ADCYAP1"
+          ],
+          "HSC/MPP": [
+            "AVP",
+            "SPINK2",
+            "AC005614.1"
+          ],
+          "Hofbauer cells": [
+            "CGA",
+            "PAGE4",
+            "XAGE3"
+          ],
+          "ILC": [
+            "AREG",
+            "AC006115.2",
+            "IL7R"
+          ],
+          "ILC precursor": [
+            "RBM24",
+            "HUNK",
+            "AC022126.1"
+          ],
+          "ILC1": [
+            "LINC01013",
+            "AC022126.1",
+            "FOXH1"
+          ],
+          "ILC2": [
+            "AL731577.2",
+            "SYCP1",
+            "RPS3AP34"
+          ],
+          "ILC3": [
+            "AL136456.1",
+            "AC244502.1",
+            "GATA3-AS1"
+          ],
+          "Intermediate macrophages": [
+            "AC092484.1",
+            "PAGE5",
+            "AC079753.2"
+          ],
+          "Intestinal macrophages": [
+            "STAB1",
+            "RP11-589C21.6",
+            "AC022126.1"
+          ],
+          "Kidney-resident macrophages": [
+            "OR2A25",
+            "AC022126.1",
+            "TRBV10-2"
+          ],
+          "Kupffer cells": [
+            "TIMD4",
+            "SNORD3D",
+            "CETP"
+          ],
+          "Large pre-B cells": [
+            "IGLL1",
+            "VPREB1",
+            "LINC01483"
+          ],
+          "Late erythroid": [
+            "LINC01644",
+            "IFIT1B",
+            "RP11-589C21.6"
+          ],
+          "MAIT cells": [
+            "KLRB1",
+            "CEBPD",
+            "GZMK"
+          ],
+          "MEMP": [
+            "CTAG2",
+            "TRBV10-2",
+            "AC067945.4"
+          ],
+          "MNP": [
+            "MTRNR2L10",
+            "AC022126.1",
+            "LINC01644"
+          ],
+          "Macrophages": [
+            "GNLY",
+            "FTL",
+            "C1QA"
+          ],
+          "Mast cells": [
+            "AL157895.1",
+            "TPSAB1",
+            "CPA3"
+          ],
+          "Megakaryocyte precursor": [
+            "FCRL4",
+            "LINC01644",
+            "AC108879.1"
+          ],
+          "Megakaryocyte-erythroid-mast cell progenitor": [
+            "FCER1A",
+            "HBD",
+            "SIGLEC17P"
+          ],
+          "Megakaryocytes/platelets": [
+            "AL157895.1",
+            "LY6G6F-LY6G6D",
+            "AL354892.2"
+          ],
+          "Memory B cells": [
+            "RPS17",
+            "MS4A1",
+            "CD74"
+          ],
+          "Memory CD4+ cytotoxic T cells": [
+            "GZMK",
+            "GZMA",
+            "TRBV10-2"
+          ],
+          "Mid erythroid": [
+            "AC018754.1",
+            "RP11-1275H24.3",
+            "TRBV10-2"
+          ],
+          "Migratory DCs": [
+            "ENTHD1",
+            "IGKJ5",
+            "AL136456.1"
+          ],
+          "Mono-mac": [
+            "KLRB1",
+            "NKG7",
+            "HLA-DRA"
+          ],
+          "Monocyte precursor": [
+            "RETN",
+            "FCN1",
+            "CD207"
+          ],
+          "Monocytes": [
+            "TYROBP",
+            "FTL",
+            "IGKC"
+          ],
+          "Myelocytes": [
+            "LYZ",
+            "MT-RNR2",
+            "FTH1"
+          ],
+          "NK cells": [
+            "NKG7",
+            "GNLY",
+            "CST3"
+          ],
+          "NKT cells": [
+            "NKG7",
+            "PRDM16",
+            "TRDV2"
+          ],
+          "Naive B cells": [
+            "TCL1A",
+            "IGHD",
+            "YBX3"
+          ],
+          "Neutrophil-myeloid progenitor": [
+            "MS4A3",
+            "MPO",
+            "KCNE5"
+          ],
+          "Neutrophils": [
+            "RP11-589C21.6",
+            "AC022126.1",
+            "PAGE5"
+          ],
+          "Non-classical monocytes": [
+            "HES4",
+            "MS4A7",
+            "AL136456.1"
+          ],
+          "Plasma cells": [
+            "DUSP26",
+            "JCHAIN",
+            "MZB1"
+          ],
+          "Plasmablasts": [
+            "HIST1H3G",
+            "AC092902.4",
+            "FOXH1"
+          ],
+          "Pre-pro-B cells": [
+            "VPREB1",
+            "AL136456.1",
+            "AC017104.6"
+          ],
+          "Pro-B cells": [
+            "VPREB1",
+            "DNTT",
+            "CTAG2"
+          ],
+          "Proliferative germinal center B cells": [
+            "PCLAF",
+            "OSTN-AS1",
+            "GLYATL2"
+          ],
+          "Promyelocytes": [
+            "PRTN3",
+            "AL731577.2",
+            "ELANE"
+          ],
+          "Regulatory T cells": [
+            "MS4A6A",
+            "RGS1",
+            "RTKN2"
+          ],
+          "Small pre-B cells": [
+            "AL731577.2",
+            "AC092902.4",
+            "CD79B"
+          ],
+          "T(agonist)": [
+            "HLA-B",
+            "SMS",
+            "COTL1"
+          ],
+          "Tcm/Naive cytotoxic T cells": [
+            "CD8B",
+            "LINC02446",
+            "CD8A"
+          ],
+          "Tcm/Naive helper T cells": [
+            "IGFBP1",
+            "EEF1G",
+            "TSHZ2"
+          ],
+          "Tem/Effector helper T cells": [
+            "ANXA1",
+            "KLF2",
+            "S100A4"
+          ],
+          "Tem/Effector helper T cells PD1+": [
+            "RP11-1070N10.3",
+            "TCL1B",
+            "LINC02100"
+          ],
+          "Tem/Temra cytotoxic T cells": [
+            "GZMH",
+            "GNLY",
+            "MT-ND3"
+          ],
+          "Tem/Trm cytotoxic T cells": [
+            "GZMK",
+            "CCL5",
+            "CD8A"
+          ],
+          "Transitional B cells": [
+            "MIR1244-2",
+            "AC067945.4",
+            "SYCP1"
+          ],
+          "Transitional DC": [
+            "SCT",
+            "SYCP1",
+            "AC108879.1"
+          ],
+          "Transitional NK": [
+            "GNLY",
+            "SYCP1",
+            "CMC1"
+          ],
+          "Treg(diff)": [
+            "S100A4",
+            "HLA-B",
+            "RPS26"
+          ],
+          "Trm cytotoxic T cells": [
+            "CCL5",
+            "CD8A",
+            "CD8B"
+          ],
+          "Type 1 helper T cells": [
+            "CCL5",
+            "KLRB1",
+            "DUSP2"
+          ],
+          "Type 17 helper T cells": [
+            "ANXA1",
+            "CEBPD",
+            "S100A4"
+          ],
+          "gamma-delta T cells": [
+            "KIR2DL4",
+            "KLRC2",
+            "FCRL4"
+          ],
+          "pDC": [
+            "SCT",
+            "AC007381.1",
+            "LRRC26"
+          ],
+          "pDC precursor": [
+            "MYBPH",
+            "AC111006.1",
+            "AC022126.1"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "declared_at": "2026-10-30T04:21:27Z",
+  "declared_before": "any CellTypist annotation of this dataset (only the author obs columns, the GEO description and the two models' label lists had been read)",
+  "dataset": "GEO GSE206289, GSE206289_pCoV40_cleaned_12062021.h5ad: PBMC from 26 SARS-CoV-2-infected infants and 14 controls, 203,402 cells; .raw.X is log1p CP10k over 25,259 genes",
+  "reference_key": "SCs (40 author subclusters), collapsed to a lineage by prefix as below; annotated_clusters (24 author clusters) used for E3",
+  "lineage_from_SCs": {
+    "T": "CD4_SC*, CD8_*", "B": "B_cells_SC*", "Mono": "CD14_mono_SC*, CD16_mono_SC*", "NK": "NK_SC*",
+    "Mgk": "Mgk", "PC": "PCs_SC*", "HSC": "HSCs", "pDC": "pDC_SC*", "cDC": "cDC_SC*", "Eryth": "Eryth"
+  },
+  "metric": "fraction of cells in each author lineage whose Immune_All_High majority-voting label is in the accepted set; overall = cell-weighted mean",
+  "accepted_high_labels": {
+    "T": ["T cells"], "B": ["B cells"], "Mono": ["Monocytes"], "NK": ["ILC"],
+    "Mgk": ["Megakaryocytes/platelets"], "PC": ["Plasma cells"], "HSC": ["HSC/MPP"],
+    "pDC": ["pDC"], "cDC": ["DC"], "Eryth": ["Erythrocytes", "Erythroid"]
+  },
+  "accepted_high_labels_for_annotated_clusters": {
+    "*_CD4_T, *_CD8_T, C16_GzK_CD8_Tcells, C21_CTLs": ["T cells"], "*_B": ["B cells"], "*_mono": ["Monocytes"], "*_NK": ["ILC"]
+  },
+  "adaptation": "The server's annotate call densifies the cells x model-genes matrix (CellTypist scales it in memory); for 203,402 cells that needs roughly 20 GB, above what this machine can spare. Cells are therefore split by donor into 4 chunks of ~51k cells, each annotated in its own call with majority voting (CellTypist's own over-clustering per chunk). Every cell is annotated once. Only Immune_All_High is run on this dataset.",
+  "expectations": [
+    {"id": "E1", "claim": "overall agreement >= 90%"},
+    {"id": "E2", "claim": "every author lineage with >= 50 cells has agreement >= 70%"},
+    {"id": "E3", "claim": "each of the 5 interferon-high author clusters (C4_ISGhi_CD4_T, C9_ISGhi_CD4_T, C15_ISGhi_CD14_mono, C17_ISGhi_B, C18_ISGhi_CD8_T) has agreement >= 70% with its lineage; i.e. the ISG-high state described by the authors does not derail lineage calls"},
+    {"id": "R1", "claim": "Report only: agreement without majority voting; agreement for infected vs control infants; full crosstab of annotated_clusters vs labels; lineages with < 50 cells"}
+  ]
+}

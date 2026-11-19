@@ -1,0 +1,46 @@
+{
+  "declared_at": "2026-10-30T04:21:27Z",
+  "declared_before": "any CellTypist annotation of this dataset (only the author obs columns and the two models' label lists had been read)",
+  "dataset": "Zenodo 10.5281/zenodo.19581816 (concept 19581815), 10x-Multiome-Pbmc10k-RNA.h5ad: healthy-donor PBMC, 9,631 cells x 29,095 genes; raw integer counts",
+  "reference_key": "cell_type (19 labels from Seurat label transfer against the Hao et al. 2021 PBMC atlas, i.e. Azimuth level 2)",
+  "metric": "fraction of cells in each author label whose majority-voting label is in the accepted set; overall = cell-weighted mean",
+  "accepted_high_labels": {
+    "CD14 Mono": ["Monocytes"], "CD16 Mono": ["Monocytes"],
+    "CD4 Naive": ["T cells"], "CD4 TCM": ["T cells"], "CD4 TEM": ["T cells"],
+    "CD8 Naive": ["T cells"], "CD8 TEM_1": ["T cells"], "CD8 TEM_2": ["T cells"],
+    "Treg": ["T cells"], "MAIT": ["T cells"], "gdT": ["T cells"],
+    "NK": ["ILC"],
+    "Naive B": ["B cells"], "Intermediate B": ["B cells"], "Memory B": ["B cells"],
+    "Plasma": ["Plasma cells"],
+    "cDC": ["DC"], "pDC": ["pDC"],
+    "HSPC": ["HSC/MPP"]
+  },
+  "accepted_low_labels": {
+    "CD14 Mono": ["Classical monocytes"],
+    "CD16 Mono": ["Non-classical monocytes"],
+    "CD4 Naive": ["Tcm/Naive helper T cells"],
+    "CD4 TCM": ["Tcm/Naive helper T cells"],
+    "CD4 TEM": ["Tem/Effector helper T cells", "Tem/Effector helper T cells PD1+", "Type 1 helper T cells", "Type 17 helper T cells"],
+    "CD8 Naive": ["Tcm/Naive cytotoxic T cells"],
+    "CD8 TEM_1": ["Tem/Temra cytotoxic T cells", "Tem/Trm cytotoxic T cells", "Trm cytotoxic T cells"],
+    "CD8 TEM_2": ["Tem/Temra cytotoxic T cells", "Tem/Trm cytotoxic T cells", "Trm cytotoxic T cells"],
+    "Treg": ["Regulatory T cells"],
+    "MAIT": ["MAIT cells"],
+    "gdT": ["gamma-delta T cells", "CRTAM+ gamma-delta T cells"],
+    "NK": ["CD16+ NK cells", "CD16- NK cells", "NK cells"],
+    "Naive B": ["Naive B cells"],
+    "Intermediate B": ["Naive B cells", "Memory B cells"],
+    "Memory B": ["Memory B cells", "Age-associated B cells"],
+    "Plasma": ["Plasma cells", "Plasmablasts"],
+    "cDC": ["DC1", "DC2", "DC"],
+    "pDC": ["pDC"],
+    "HSPC": ["HSC/MPP", "CMP", "GMP", "MEMP", "ELP", "Megakaryocyte-erythroid-mast cell progenitor", "Neutrophil-myeloid progenitor"]
+  },
+  "rationale": "Azimuth's 'Intermediate B' sits between naive and memory, so either CellTypist B-cell state is accepted. HSPC accepts any progenitor label. 'Tcm/Naive' is one CellTypist label, so naive and TCM CD4 cells map to it.",
+  "expectations": [
+    {"id": "E1", "claim": "Immune_All_High: overall agreement >= 90%"},
+    {"id": "E2", "claim": "Immune_All_High: every author label with >= 50 cells has agreement >= 70%"},
+    {"id": "E3", "claim": "Immune_All_Low: overall agreement >= 70%"},
+    {"id": "R1", "claim": "Report only: per-label Immune_All_Low agreement; agreement without majority voting; labels with < 50 cells (HSPC 17, Plasma 12); number of model features overlapping"}
+  ]
+}

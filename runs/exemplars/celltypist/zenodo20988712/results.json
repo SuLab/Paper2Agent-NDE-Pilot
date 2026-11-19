@@ -1,0 +1,729 @@
+{
+  "server": "/home/asu/Science/paper2agent-runs/exemplars/servers/celltypist-mcp/src/celltypist_mcp.py",
+  "python": "/home/asu/Science/paper2agent-runs/exemplars/servers/celltypist-mcp/.venv/bin/python",
+  "tools": [
+    "celltypist_annotate_cells",
+    "celltypist_compare_with_reference",
+    "celltypist_inspect_model",
+    "celltypist_list_models",
+    "celltypist_train_model"
+  ],
+  "calls": [
+    {
+      "name": "annotate_high",
+      "tool": "celltypist_annotate_cells",
+      "arguments": {
+        "adata_path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/covid_pbmc_log1p_cp10k_graph.h5ad",
+        "model": "Immune_All_High.pkl",
+        "majority_voting": true,
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs"
+      },
+      "seconds": 14.8,
+      "result": {
+        "message": "Annotated 29989 cells with Immune_All_High.pkl (best match)",
+        "reference": "https://github.com/Teichlab/celltypist/blob/fe357564a6625d3b1732a022fd39f18e55696e80/docs/notebook/celltypist_tutorial.ipynb",
+        "artifacts": [
+          {
+            "description": "per-cell predicted labels (and over_clustering, majority_voting when run)",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs/celltypist_annotate_cells_20261029-213810_vk6n9h7p/predicted_labels.csv"
+          },
+          {
+            "description": "cell-by-cell-type decision scores",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs/celltypist_annotate_cells_20261029-213810_vk6n9h7p/decision_matrix.csv"
+          },
+          {
+            "description": "cell-by-cell-type probabilities",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs/celltypist_annotate_cells_20261029-213810_vk6n9h7p/probability_matrix.csv"
+          },
+          {
+            "description": "input AnnData with predicted labels and conf_score in obs",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs/celltypist_annotate_cells_20261029-213810_vk6n9h7p/annotated.h5ad"
+          }
+        ],
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs/celltypist_annotate_cells_20261029-213810_vk6n9h7p",
+        "n_cells": 29989,
+        "n_model_cell_types": 32,
+        "model": "Immune_All_High.pkl",
+        "model_file": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/celltypist_home/data/models/Immune_All_High.pkl",
+        "mode": "best match",
+        "majority_voting_requested": true,
+        "majority_voting_performed": true,
+        "label_frequencies": {
+          "predicted_labels": [
+            {
+              "celltype": "T cells",
+              "counts": 11651
+            },
+            {
+              "celltype": "Monocytes",
+              "counts": 6137
+            },
+            {
+              "celltype": "ILC",
+              "counts": 6011
+            },
+            {
+              "celltype": "B cells",
+              "counts": 1869
+            },
+            {
+              "celltype": "DC",
+              "counts": 1403
+            },
+            {
+              "celltype": "Plasma cells",
+              "counts": 1368
+            },
+            {
+              "celltype": "Megakaryocytes/platelets",
+              "counts": 972
+            },
+            {
+              "celltype": "pDC",
+              "counts": 224
+            },
+            {
+              "celltype": "HSC/MPP",
+              "counts": 138
+            },
+            {
+              "celltype": "ETP",
+              "counts": 43
+            },
+            {
+              "celltype": "Megakaryocyte precursor",
+              "counts": 39
+            },
+            {
+              "celltype": "Erythroid",
+              "counts": 36
+            },
+            {
+              "celltype": "Macrophages",
+              "counts": 31
+            },
+            {
+              "celltype": "Double-positive thymocytes",
+              "counts": 21
+            },
+            {
+              "celltype": "Cycling cells",
+              "counts": 15
+            },
+            {
+              "celltype": "Mast cells",
+              "counts": 8
+            },
+            {
+              "celltype": "Double-negative thymocytes",
+              "counts": 7
+            },
+            {
+              "celltype": "Myelocytes",
+              "counts": 4
+            },
+            {
+              "celltype": "Erythrocytes",
+              "counts": 3
+            },
+            {
+              "celltype": "Monocyte precursor",
+              "counts": 2
+            },
+            {
+              "celltype": "Epithelial cells",
+              "counts": 2
+            },
+            {
+              "celltype": "B-cell lineage",
+              "counts": 1
+            },
+            {
+              "celltype": "Endothelial cells",
+              "counts": 1
+            },
+            {
+              "celltype": "Fibroblasts",
+              "counts": 1
+            },
+            {
+              "celltype": "MNP",
+              "counts": 1
+            },
+            {
+              "celltype": "Mono-mac",
+              "counts": 1
+            }
+          ],
+          "majority_voting": [
+            {
+              "celltype": "T cells",
+              "counts": 11837
+            },
+            {
+              "celltype": "Monocytes",
+              "counts": 6126
+            },
+            {
+              "celltype": "ILC",
+              "counts": 5497
+            },
+            {
+              "celltype": "B cells",
+              "counts": 1964
+            },
+            {
+              "celltype": "Plasma cells",
+              "counts": 1528
+            },
+            {
+              "celltype": "DC",
+              "counts": 1466
+            },
+            {
+              "celltype": "Megakaryocytes/platelets",
+              "counts": 971
+            },
+            {
+              "celltype": "HSC/MPP",
+              "counts": 262
+            },
+            {
+              "celltype": "pDC",
+              "counts": 232
+            },
+            {
+              "celltype": "ETP",
+              "counts": 55
+            },
+            {
+              "celltype": "Erythroid",
+              "counts": 51
+            }
+          ]
+        },
+        "over_clustering_source": "celltypist Leiden over-clustering",
+        "n_over_clusters": 208,
+        "min_prop": 0.0
+      }
+    },
+    {
+      "name": "compare_high",
+      "tool": "celltypist_compare_with_reference",
+      "arguments": {
+        "annotation_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs/celltypist_annotate_cells_20261029-213810_vk6n9h7p",
+        "reference_key": "large",
+        "use_as_prediction": "majority_voting",
+        "plot_group_probabilities": false,
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs"
+      },
+      "seconds": 2.1,
+      "result": {
+        "message": "Compared majority_voting with obs['large'] for 29989 cells: 5 reference groups x 11 predicted labels.",
+        "reference": "https://github.com/Teichlab/celltypist/blob/fe357564a6625d3b1732a022fd39f18e55696e80/docs/notebook/celltypist_tutorial_ml.ipynb",
+        "artifacts": [
+          {
+            "description": "CellTypist label-transfer dot plot (majority_voting rows vs large columns)",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs/compare_with_reference_20261029_213817_36mt27n1/dotplot.png"
+          },
+          {
+            "description": "Dot sizes: fraction of each reference group assigned to each predicted label",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs/compare_with_reference_20261029_213817_36mt27n1/dotplot_fraction.csv"
+          },
+          {
+            "description": "Dot colours: mean probability of the predicted label within each reference group",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs/compare_with_reference_20261029_213817_36mt27n1/dotplot_mean_probability.csv"
+          },
+          {
+            "description": "Cell counts: large (rows) x majority_voting (columns)",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs/compare_with_reference_20261029_213817_36mt27n1/crosstab.csv"
+          }
+        ],
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs/compare_with_reference_20261029_213817_36mt27n1",
+        "n_cells": 29989,
+        "reference_key": "large",
+        "use_as_prediction": "majority_voting",
+        "n_reference_groups": 5,
+        "n_predicted_labels": 11,
+        "n_cells_missing_reference": 0,
+        "reference_group_sizes": {
+          "B": 3786,
+          "Megakaryocyte": 1138,
+          "Mono": 6956,
+          "Neutrophil": 502,
+          "T": 17607
+        }
+      }
+    },
+    {
+      "name": "annotate_low",
+      "tool": "celltypist_annotate_cells",
+      "arguments": {
+        "adata_path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/covid_pbmc_log1p_cp10k_graph.h5ad",
+        "model": "Immune_All_Low.pkl",
+        "majority_voting": true,
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs"
+      },
+      "seconds": 33.6,
+      "result": {
+        "message": "Annotated 29989 cells with Immune_All_Low.pkl (best match)",
+        "reference": "https://github.com/Teichlab/celltypist/blob/fe357564a6625d3b1732a022fd39f18e55696e80/docs/notebook/celltypist_tutorial.ipynb",
+        "artifacts": [
+          {
+            "description": "per-cell predicted labels (and over_clustering, majority_voting when run)",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs/celltypist_annotate_cells_20261029-213837_9d9cf8zj/predicted_labels.csv"
+          },
+          {
+            "description": "cell-by-cell-type decision scores",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs/celltypist_annotate_cells_20261029-213837_9d9cf8zj/decision_matrix.csv"
+          },
+          {
+            "description": "cell-by-cell-type probabilities",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs/celltypist_annotate_cells_20261029-213837_9d9cf8zj/probability_matrix.csv"
+          },
+          {
+            "description": "input AnnData with predicted labels and conf_score in obs",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs/celltypist_annotate_cells_20261029-213837_9d9cf8zj/annotated.h5ad"
+          }
+        ],
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs/celltypist_annotate_cells_20261029-213837_9d9cf8zj",
+        "n_cells": 29989,
+        "n_model_cell_types": 98,
+        "model": "Immune_All_Low.pkl",
+        "model_file": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/celltypist_home/data/models/Immune_All_Low.pkl",
+        "mode": "best match",
+        "majority_voting_requested": true,
+        "majority_voting_performed": true,
+        "label_frequencies": {
+          "predicted_labels": [
+            {
+              "celltype": "Tcm/Naive helper T cells",
+              "counts": 5794
+            },
+            {
+              "celltype": "Classical monocytes",
+              "counts": 4541
+            },
+            {
+              "celltype": "Tem/Temra cytotoxic T cells",
+              "counts": 4419
+            },
+            {
+              "celltype": "CD16+ NK cells",
+              "counts": 4270
+            },
+            {
+              "celltype": "Non-classical monocytes",
+              "counts": 1475
+            },
+            {
+              "celltype": "DC2",
+              "counts": 1268
+            },
+            {
+              "celltype": "Megakaryocytes/platelets",
+              "counts": 992
+            },
+            {
+              "celltype": "Naive B cells",
+              "counts": 887
+            },
+            {
+              "celltype": "Plasma cells",
+              "counts": 854
+            },
+            {
+              "celltype": "Tem/Trm cytotoxic T cells",
+              "counts": 687
+            },
+            {
+              "celltype": "Regulatory T cells",
+              "counts": 684
+            },
+            {
+              "celltype": "NK cells",
+              "counts": 674
+            },
+            {
+              "celltype": "Memory B cells",
+              "counts": 610
+            },
+            {
+              "celltype": "Tem/Effector helper T cells",
+              "counts": 604
+            },
+            {
+              "celltype": "Plasmablasts",
+              "counts": 485
+            },
+            {
+              "celltype": "Age-associated B cells",
+              "counts": 348
+            },
+            {
+              "celltype": "Tcm/Naive cytotoxic T cells",
+              "counts": 269
+            },
+            {
+              "celltype": "pDC",
+              "counts": 231
+            },
+            {
+              "celltype": "MAIT cells",
+              "counts": 135
+            },
+            {
+              "celltype": "HSC/MPP",
+              "counts": 103
+            },
+            {
+              "celltype": "DC1",
+              "counts": 56
+            },
+            {
+              "celltype": "Monocytes",
+              "counts": 51
+            },
+            {
+              "celltype": "ETP",
+              "counts": 47
+            },
+            {
+              "celltype": "Megakaryocyte precursor",
+              "counts": 46
+            },
+            {
+              "celltype": "Double-positive thymocytes",
+              "counts": 43
+            },
+            {
+              "celltype": "CD16- NK cells",
+              "counts": 40
+            },
+            {
+              "celltype": "CRTAM+ gamma-delta T cells",
+              "counts": 39
+            },
+            {
+              "celltype": "Macrophages",
+              "counts": 38
+            },
+            {
+              "celltype": "ILC3",
+              "counts": 31
+            },
+            {
+              "celltype": "MEMP",
+              "counts": 29
+            },
+            {
+              "celltype": "Trm cytotoxic T cells",
+              "counts": 25
+            },
+            {
+              "celltype": "Late erythroid",
+              "counts": 18
+            },
+            {
+              "celltype": "Type 17 helper T cells",
+              "counts": 14
+            },
+            {
+              "celltype": "B cells",
+              "counts": 12
+            },
+            {
+              "celltype": "Myelocytes",
+              "counts": 12
+            },
+            {
+              "celltype": "Mast cells",
+              "counts": 12
+            },
+            {
+              "celltype": "Treg(diff)",
+              "counts": 11
+            },
+            {
+              "celltype": "DC",
+              "counts": 11
+            },
+            {
+              "celltype": "Follicular helper T cells",
+              "counts": 9
+            },
+            {
+              "celltype": "Double-negative thymocytes",
+              "counts": 9
+            },
+            {
+              "celltype": "DC3",
+              "counts": 8
+            },
+            {
+              "celltype": "NKT cells",
+              "counts": 8
+            },
+            {
+              "celltype": "Type 1 helper T cells",
+              "counts": 8
+            },
+            {
+              "celltype": "Early erythroid",
+              "counts": 7
+            },
+            {
+              "celltype": "Erythrophagocytic macrophages",
+              "counts": 7
+            },
+            {
+              "celltype": "Erythrocytes",
+              "counts": 6
+            },
+            {
+              "celltype": "Proliferative germinal center B cells",
+              "counts": 6
+            },
+            {
+              "celltype": "T(agonist)",
+              "counts": 5
+            },
+            {
+              "celltype": "CD8a/b(entry)",
+              "counts": 5
+            },
+            {
+              "celltype": "Alveolar macrophages",
+              "counts": 4
+            },
+            {
+              "celltype": "Megakaryocyte-erythroid-mast cell progenitor",
+              "counts": 4
+            },
+            {
+              "celltype": "Transitional B cells",
+              "counts": 4
+            },
+            {
+              "celltype": "ILC",
+              "counts": 3
+            },
+            {
+              "celltype": "Cycling T cells",
+              "counts": 3
+            },
+            {
+              "celltype": "Kupffer cells",
+              "counts": 3
+            },
+            {
+              "celltype": "Epithelial cells",
+              "counts": 3
+            },
+            {
+              "celltype": "Mid erythroid",
+              "counts": 3
+            },
+            {
+              "celltype": "CD8a/a",
+              "counts": 2
+            },
+            {
+              "celltype": "Transitional NK",
+              "counts": 2
+            },
+            {
+              "celltype": "Monocyte precursor",
+              "counts": 2
+            },
+            {
+              "celltype": "Early MK",
+              "counts": 2
+            },
+            {
+              "celltype": "Intermediate macrophages",
+              "counts": 2
+            },
+            {
+              "celltype": "gamma-delta T cells",
+              "counts": 2
+            },
+            {
+              "celltype": "Follicular B cells",
+              "counts": 1
+            },
+            {
+              "celltype": "Intestinal macrophages",
+              "counts": 1
+            },
+            {
+              "celltype": "Cycling monocytes",
+              "counts": 1
+            },
+            {
+              "celltype": "Cycling NK cells",
+              "counts": 1
+            },
+            {
+              "celltype": "DC precursor",
+              "counts": 1
+            },
+            {
+              "celltype": "Fibroblasts",
+              "counts": 1
+            },
+            {
+              "celltype": "Mono-mac",
+              "counts": 1
+            }
+          ],
+          "majority_voting": [
+            {
+              "celltype": "Tcm/Naive helper T cells",
+              "counts": 6282
+            },
+            {
+              "celltype": "Classical monocytes",
+              "counts": 4766
+            },
+            {
+              "celltype": "Tem/Temra cytotoxic T cells",
+              "counts": 4735
+            },
+            {
+              "celltype": "CD16+ NK cells",
+              "counts": 4687
+            },
+            {
+              "celltype": "DC2",
+              "counts": 1390
+            },
+            {
+              "celltype": "Non-classical monocytes",
+              "counts": 1360
+            },
+            {
+              "celltype": "Plasma cells",
+              "counts": 1025
+            },
+            {
+              "celltype": "Megakaryocytes/platelets",
+              "counts": 971
+            },
+            {
+              "celltype": "Naive B cells",
+              "counts": 839
+            },
+            {
+              "celltype": "Memory B cells",
+              "counts": 807
+            },
+            {
+              "celltype": "Tem/Trm cytotoxic T cells",
+              "counts": 629
+            },
+            {
+              "celltype": "Plasmablasts",
+              "counts": 503
+            },
+            {
+              "celltype": "Tem/Effector helper T cells",
+              "counts": 486
+            },
+            {
+              "celltype": "Regulatory T cells",
+              "counts": 398
+            },
+            {
+              "celltype": "HSC/MPP",
+              "counts": 262
+            },
+            {
+              "celltype": "pDC",
+              "counts": 232
+            },
+            {
+              "celltype": "Age-associated B cells",
+              "counts": 211
+            },
+            {
+              "celltype": "MAIT cells",
+              "counts": 108
+            },
+            {
+              "celltype": "DC1",
+              "counts": 76
+            },
+            {
+              "celltype": "Tcm/Naive cytotoxic T cells",
+              "counts": 71
+            },
+            {
+              "celltype": "ETP",
+              "counts": 55
+            },
+            {
+              "celltype": "Late erythroid",
+              "counts": 51
+            },
+            {
+              "celltype": "ILC3",
+              "counts": 45
+            }
+          ]
+        },
+        "over_clustering_source": "celltypist Leiden over-clustering",
+        "n_over_clusters": 208,
+        "min_prop": 0.0
+      }
+    },
+    {
+      "name": "compare_low",
+      "tool": "celltypist_compare_with_reference",
+      "arguments": {
+        "annotation_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs/celltypist_annotate_cells_20261029-213837_9d9cf8zj",
+        "reference_key": "large",
+        "use_as_prediction": "majority_voting",
+        "plot_group_probabilities": false,
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs"
+      },
+      "seconds": 2.7,
+      "result": {
+        "message": "Compared majority_voting with obs['large'] for 29989 cells: 5 reference groups x 23 predicted labels.",
+        "reference": "https://github.com/Teichlab/celltypist/blob/fe357564a6625d3b1732a022fd39f18e55696e80/docs/notebook/celltypist_tutorial_ml.ipynb",
+        "artifacts": [
+          {
+            "description": "CellTypist label-transfer dot plot (majority_voting rows vs large columns)",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs/compare_with_reference_20261029_213853_ewa_pkwt/dotplot.png"
+          },
+          {
+            "description": "Dot sizes: fraction of each reference group assigned to each predicted label",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs/compare_with_reference_20261029_213853_ewa_pkwt/dotplot_fraction.csv"
+          },
+          {
+            "description": "Dot colours: mean probability of the predicted label within each reference group",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs/compare_with_reference_20261029_213853_ewa_pkwt/dotplot_mean_probability.csv"
+          },
+          {
+            "description": "Cell counts: large (rows) x majority_voting (columns)",
+            "path": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs/compare_with_reference_20261029_213853_ewa_pkwt/crosstab.csv"
+          }
+        ],
+        "output_dir": "/home/asu/Science/paper2agent-runs/exemplars/celltypist/zenodo20988712/mcp_runs/compare_with_reference_20261029_213853_ewa_pkwt",
+        "n_cells": 29989,
+        "reference_key": "large",
+        "use_as_prediction": "majority_voting",
+        "n_reference_groups": 5,
+        "n_predicted_labels": 23,
+        "n_cells_missing_reference": 0,
+        "reference_group_sizes": {
+          "B": 3786,
+          "Megakaryocyte": 1138,
+          "Mono": 6956,
+          "Neutrophil": 502,
+          "T": 17607
+        }
+      }
+    }
+  ]
+}

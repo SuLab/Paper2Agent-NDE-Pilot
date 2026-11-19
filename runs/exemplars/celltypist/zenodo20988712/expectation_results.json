@@ -1,0 +1,255 @@
+{
+ "expectations": {
+  "E1": {
+   "pass": true,
+   "evidence": {
+    "overall": 0.9454
+   }
+  },
+  "E2": {
+   "pass": false,
+   "evidence": {
+    "per_group": {
+     "B": {
+      "agreement": 0.874,
+      "cells": 3786
+     },
+     "Megakaryocyte": {
+      "agreement": 0.8506,
+      "cells": 1138
+     },
+     "Mono": {
+      "agreement": 0.9934,
+      "cells": 6956
+     },
+     "Neutrophil": {
+      "agreement": 0.0,
+      "cells": 502
+     },
+     "T": {
+      "agreement": 0.9748,
+      "cells": 17607
+     }
+    },
+    "below_bar": [
+     "Neutrophil"
+    ]
+   }
+  }
+ },
+ "verified_sensible": false,
+ "report_only": {
+  "per_lineage": {
+   "B": {
+    "agreement": 0.874,
+    "cells": 3786
+   },
+   "Megakaryocyte": {
+    "agreement": 0.8506,
+    "cells": 1138
+   },
+   "Mono": {
+    "agreement": 0.9934,
+    "cells": 6956
+   },
+   "Neutrophil": {
+    "agreement": 0.0,
+    "cells": 502
+   },
+   "T": {
+    "agreement": 0.9748,
+    "cells": 17607
+   }
+  },
+  "lineages_below_50_cells": {},
+  "per_cell_no_voting_overall": 0.9384,
+  "agreement_by_batch": {
+   "Aruna": 0.9476,
+   "Wilk": 0.9439
+  },
+  "agreement_by_sev_level": {
+   "1": 0.9588,
+   "4": 0.9299
+  },
+  "high_top_labels_per_lineage": {
+   "B": {
+    "B cells": 1962,
+    "Plasma cells": 1347,
+    "pDC": 214
+   },
+   "Megakaryocyte": {
+    "Megakaryocytes/platelets": 968,
+    "T cells": 89,
+    "Erythroid": 22
+   },
+   "Mono": {
+    "Monocytes": 5462,
+    "DC": 1433,
+    "HSC/MPP": 24
+   },
+   "Neutrophil": {
+    "Monocytes": 431,
+    "Plasma cells": 49,
+    "DC": 17
+   },
+   "T": {
+    "T cells": 11684,
+    "ILC": 5480,
+    "HSC/MPP": 194
+   }
+  },
+  "low_top_labels_per_author_cluster": {
+   "B_c24": {
+    "Memory B cells": 731,
+    "Naive B cells": 567,
+    "Plasma cells": 251
+   },
+   "B_c25": {
+    "Plasma cells": 663,
+    "Plasmablasts": 380,
+    "pDC": 206
+   },
+   "B_c26": {
+    "Naive B cells": 258,
+    "CD16+ NK cells": 108,
+    "Memory B cells": 54
+   },
+   "B_c27": {
+    "Classical monocytes": 44,
+    "Non-classical monocytes": 37,
+    "Plasma cells": 13
+   },
+   "B_c28": {
+    "Memory B cells": 17,
+    "Naive B cells": 11,
+    "Tcm/Naive helper T cells": 10
+   },
+   "Megakaryocyte_c31": {
+    "Megakaryocytes/platelets": 968,
+    "Tcm/Naive helper T cells": 86,
+    "Late erythroid": 22
+   },
+   "Mono_c13": {
+    "Classical monocytes": 1172,
+    "DC2": 43,
+    "Non-classical monocytes": 24
+   },
+   "Mono_c14": {
+    "Classical monocytes": 1511,
+    "DC2": 168,
+    "Non-classical monocytes": 62
+   },
+   "Mono_c15": {
+    "Non-classical monocytes": 1142,
+    "Classical monocytes": 144,
+    "DC2": 2
+   },
+   "Mono_c16": {
+    "DC2": 1110,
+    "Classical monocytes": 144,
+    "DC1": 67
+   },
+   "Mono_c17": {
+    "Classical monocytes": 313,
+    "Non-classical monocytes": 45,
+    "DC2": 24
+   },
+   "Mono_c18": {
+    "Classical monocytes": 177,
+    "DC2": 17,
+    "Megakaryocytes/platelets": 2
+   },
+   "Mono_c19": {
+    "Classical monocytes": 597,
+    "DC2": 1
+   },
+   "Mono_c22": {
+    "Classical monocytes": 128
+   },
+   "Neutrophil_c29": {
+    "Classical monocytes": 409,
+    "Plasma cells": 49,
+    "Non-classical monocytes": 22
+   },
+   "T_c1": {
+    "Tcm/Naive helper T cells": 4027,
+    "Regulatory T cells": 68,
+    "Tcm/Naive cytotoxic T cells": 60
+   },
+   "T_c2": {
+    "Tem/Temra cytotoxic T cells": 3609,
+    "CD16+ NK cells": 716,
+    "Tem/Trm cytotoxic T cells": 340
+   },
+   "T_c3": {
+    "CD16+ NK cells": 3491,
+    "Tem/Temra cytotoxic T cells": 355,
+    "Tcm/Naive helper T cells": 10
+   },
+   "T_c4": {
+    "Tcm/Naive helper T cells": 1610,
+    "Tem/Effector helper T cells": 413,
+    "Regulatory T cells": 303
+   },
+   "T_c5": {
+    "Tem/Temra cytotoxic T cells": 160,
+    "CD16+ NK cells": 93,
+    "Classical monocytes": 45
+   },
+   "T_c6": {
+    "Tcm/Naive helper T cells": 58,
+    "Regulatory T cells": 13,
+    "Tem/Effector helper T cells": 9
+   },
+   "T_c7": {
+    "Tem/Temra cytotoxic T cells": 319,
+    "Tem/Trm cytotoxic T cells": 140,
+    "Tcm/Naive helper T cells": 93
+   },
+   "T_c8": {
+    "CD16+ NK cells": 231,
+    "HSC/MPP": 187,
+    "Tem/Temra cytotoxic T cells": 172
+   },
+   "T_c9": {
+    "Tcm/Naive helper T cells": 160,
+    "Tem/Temra cytotoxic T cells": 25,
+    "CD16+ NK cells": 10
+   },
+   "T_c10": {
+    "Tcm/Naive helper T cells": 30,
+    "Classical monocytes": 20,
+    "Tem/Trm cytotoxic T cells": 1
+   },
+   "T_c11": {
+    "Tcm/Naive helper T cells": 35,
+    "Regulatory T cells": 3,
+    "Tem/Effector helper T cells": 2
+   }
+  },
+  "plasmablast_plus_plasma_fraction_per_donor_low_mv": {
+   "CoV-3-Wilk": 0.0363,
+   "CoV-4-Wilk": 0.3702,
+   "CoV-34-Aruna": 0.0018,
+   "CoV-36-Aruna": 0.04,
+   "HD-1-Wilk": 0.0009,
+   "HD-4-Wilk": 0.0043,
+   "HD-20-Aruna": 0.0014,
+   "HD-21-Aruna": 0.0002
+  },
+  "annotate_call_summaries": {
+   "annotate_high": {
+    "n_cells": 29989
+   },
+   "annotate_low": {
+    "n_cells": 29989
+   }
+  }
+ },
+ "post_hoc_not_scored": {
+  "added_after_scoring": "2026-10-29 PDT, after E2 failed on the Neutrophil lineage; does not change the result",
+  "observation": "CellTypist (Immune_All_High, majority voting) called the 502 author 'Neutrophil' cells Monocytes (431), Plasma cells (49) and DC (17); none Granulocytes. Mean log1p CP10k in author Neutrophil vs Mono: LYZ 4.26 vs 4.20, CD14 1.15 vs 1.40, FCN1 2.63 vs 2.76, HLA-DRA 1.44 vs 2.63, S100A8 4.16 vs 3.29, FCGR3B 0.26 vs 0.03, CXCR2 0.23 vs 0.04. The 14,881-gene demo subset lacks LTF, DEFA3, DEFA4, MPO, ELANE, CEACAM8 and MMP8.",
+  "interpretation": "The cluster is monocyte-like with a weak neutrophil signal and is HLA-DR positive, which mature neutrophils are not, so the author label itself is uncertain. HLA-DR-low monocytes or a monocyte/immature-neutrophil mix are possibilities (hypotheses, not tested). The missing granule genes also mean neither the authors' nor CellTypist's call can be checked on the strongest neutrophil markers in this file.",
+  "other": "B lineage 87.4%: 214 cells called pDC (all in author cluster B_c25), which the mapping accepts only under Mono. Plasmablast + plasma fraction (Immune_All_Low): CoV donors 0.2-37% (CoV-4-Wilk 37%), healthy donors 0.02-0.4%."
+ }
+}
